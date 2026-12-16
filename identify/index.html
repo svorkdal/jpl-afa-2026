@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help identify cars and flags · Sonoma AFA 2026, car 69</title>
+<style>
+:root{--bg:#f6f4ef;--fg:#1b1e23;--mu:#5d6570;--card:#fff;--ln:#dcd8cf;--ac:#8a6400;--acbg:#b8860b;--ok:#1f7a45;--chip:#ece8df}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#e8ecf1;--mu:#98a2ae;--card:#1c2027;--ln:#2c323b;--ac:#ffd23f;--acbg:#ffd23f;--ok:#6fd49a;--chip:#252a33}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}main{max-width:1180px;margin:0 auto;padding:18px 20px 70px}
+header{max-width:1180px;margin:0 auto;padding:18px 20px 0}
+h1{font-size:26px;line-height:1.2;margin:6px 0 4px}h2{font-size:20px;margin:30px 0 8px}h3{font-size:16px;margin:0 0 4px}
+p{margin:0 0 10px}.mu{color:var(--mu)}.sm{font-size:14px}.back{font-size:14px;text-decoration:none}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 0;border-bottom:1px solid var(--ln);padding-bottom:10px}
+nav a{padding:7px 12px;border-radius:8px;text-decoration:none;color:var(--fg);background:var(--chip);font-size:14.5px;white-space:nowrap}
+nav a.on{background:var(--acbg);color:#14171c;font-weight:600}nav a small{opacity:.75;margin-left:5px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:14px 16px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:var(--chip);border:1px solid var(--ln);border-radius:8px;padding:9px 13px;cursor:pointer;min-height:42px}
+button:hover{border-color:var(--ac)}button.pri{background:var(--acbg);color:#14171c;border-color:transparent;font-weight:600}
+button.sel{outline:2px solid var(--ac);outline-offset:1px;font-weight:600}button:disabled{opacity:.5;cursor:default}
+input[type=text],textarea{background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:9px 11px;width:100%}
+kbd{font:12px ui-monospace,Menlo,monospace;border:1px solid var(--ln);border-radius:4px;padding:0 5px;margin-right:6px;color:var(--mu)}
+/* how it works */
+.flow{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0 4px}
+.flow div{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:10px 11px;font-size:13.5px;position:relative}
+.flow b{display:block;font-size:14.5px;margin-bottom:2px}.flow i{font-style:normal;color:var(--ac);font-weight:700;margin-right:5px}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.steps .card p{font-size:14.5px;margin:0}
+.steps .n{color:var(--ac);font-weight:700;margin-right:6px}
+.num{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.num div{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:10px 12px}
+.num b{font-size:22px;display:block;line-height:1.2}.num span{font-size:13px;color:var(--mu)}
+/* player */
+.player{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;margin-top:10px}
+.stage{position:relative;background:#000;border-radius:10px;overflow:hidden;aspect-ratio:16/9}
+.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%}.stage canvas{pointer-events:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.chips button{min-height:36px;padding:6px 10px;font-size:13.5px}
+.ctl{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}.ctl input[type=range]{flex:1;min-width:120px}
+.inview{font-size:14px;max-height:430px;overflow:auto}.inview .row{padding:6px 4px;border-bottom:1px solid var(--ln);cursor:pointer;display:flex;gap:8px}
+.inview .row:hover{background:var(--chip)}.inview b{min-width:54px}.tier{font-size:12px;color:var(--mu)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin-top:8px}.legend i{display:inline-block;width:22px;height:0;border-top:3px solid #fff;vertical-align:middle;margin-right:5px}
+/* queues */
+.q{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:16px;margin-top:14px}
+.zooms{display:flex;gap:8px;flex-wrap:wrap}.zooms img{border-radius:8px;border:1px solid var(--ln);max-width:100%;height:auto;background:#000;flex:1 1 30%;min-width:0;object-fit:contain;cursor:zoom-in}
+.zooms.one img{flex:1 1 100%}.zooms img.big{flex:1 1 100%;cursor:zoom-out}
+.ctx{position:relative;margin-top:8px;border-radius:8px;overflow:hidden;border:1px solid var(--ln);background:#000}.ctx img{display:block;width:100%;height:auto}
+.ctx .bx{position:absolute;border:2px solid #ffd23f;box-shadow:0 0 0 1px #000}
+.frames{display:flex;gap:4px;margin-top:6px}.frames button{min-height:32px;padding:3px 9px;font-size:13px}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin:10px 0}.opts button{text-align:left;font-size:14.5px}
+.guess{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding:10px;border:1px dashed var(--ln);border-radius:10px}
+.guess img{width:120px;height:auto;border-radius:6px;flex:none}
+.sug{margin-top:6px;max-height:300px;overflow:auto;border:1px solid var(--ln);border-radius:8px}.sug:empty{display:none}
+.sug .row{display:flex;gap:9px;padding:7px 9px;border-bottom:1px solid var(--ln);cursor:pointer;font-size:14px;align-items:center}
+.sug .row:hover,.sug .row.on{background:var(--chip)}.sug img{width:74px;height:50px;object-fit:cover;border-radius:5px;flex:none;background:#000}.sug .noimg{width:74px;height:50px;flex:none}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.prog{font-size:13.5px;color:var(--mu);margin-top:10px}
+.saved{color:var(--ok);font-size:14px;min-height:21px;margin-top:6px}
+/* car book */
+.book{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.book .card{padding:10px}.book img{width:100%;height:150px;object-fit:cover;border-radius:6px;background:#000;display:block;margin-bottom:6px}
+.book .nopic{height:150px;border-radius:6px;background:var(--chip);display:flex;align-items:center;justify-content:center;color:var(--mu);font-size:13px;margin-bottom:6px}
+.book .nb{font-size:22px;font-weight:700}.book p{font-size:13.5px;margin:3px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--ln);vertical-align:top}th{color:var(--mu);font-weight:600;font-size:13px}
+.tw{overflow-x:auto}
+dialog{border:1px solid var(--ln);border-radius:12px;background:var(--card);color:var(--fg);max-width:520px;width:calc(100% - 28px);padding:16px}
+dialog::backdrop{background:rgba(0,0,0,.55)}dialog img{width:100%;border-radius:8px;margin:6px 0}
+@media (max-width:860px){.player,.q{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.num{grid-template-columns:repeat(2,1fr)}
+ main,header{padding-left:12px;padding-right:12px}h1{font-size:22px}.inview{max-height:230px}.opts{grid-template-columns:1fr 1fr}.guess img{width:92px}}
+</style></head><body>
+<header>
+<a class="back" href="../">← All pages</a>
+<h1>Help identify cars and flags</h1>
+<p class="mu">Sonoma Arse-Freeze-Apalooza 2026, car 69. One camera on our windshield saw most of the field go by. See how the cars and flags in it get named, and add what you know.</p>
+<nav id="nav"></nav>
+</header>
+<main id="main"><p class="mu">Loading…</p></main>
+<dialog id="dlg"></dialog>
+<script src="app.js"></script>
+</body></html>
