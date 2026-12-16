@@ -83,6 +83,8 @@ body.nar.cock #vid,body.nar.cock #yt,body.nar.cock #novid{inset:74px 0 auto 0;wi
 body.nar.cock #gl.inset{inset:calc(80px + 56.25vw) auto auto 6px;width:calc(100% - 12px);height:calc(100% - 86px - 56.25vw - var(--barh))}
 body.nar.cock #tower,body.nar.cock #feed{top:calc(86px + 56.25vw)}body.nar.cock #tower{left:12px}body.nar.cock #feed{right:12px}
 body.nar.cock #tele{left:12px;bottom:calc(var(--barh) + 6px)}
+/* team site, cockpit: the race video carries its own dashboard (speed, revs, gear, lap, lap time, driver), so ours steps aside */
+body.yt.cock #tele,body.yt.cock #lapw,body.yt.cock #drv{display:none}
 body.nar #bar{flex-wrap:wrap}body.nar #tl{flex:1 1 100%}body.nar #touch{margin-left:auto}
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script>
@@ -91,7 +93,7 @@ body.nar #bar{flex-wrap:wrap}body.nar #tl{flex:1 1 100%}body.nar #touch{margin-l
 <div id="yt"><div id="ytp"></div></div><canvas id="gl"></canvas>
 <div id="ar"></div><div id="labels"></div>
 <div id="tower" class="pan"><div id="tsum"></div><h4 id="thead" title="fold">ORDER (LAPS FROM TIMING)</h4><div id="trows"></div><div class="sep"></div><h4>ON TRACK NEAR US</h4><div id="near"></div><div class="sep"></div><div id="note">Solid label: seen on our video. Outlined label and ~: place presumed from timing (drawn within 100 m of us; whole field in the overview).</div></div>
-<div id="status" class="pan"><b id="clock">--:--:--</b><span id="day"></span><span>Lap <b id="lapn">-</b></span><span id="drv"></span><span id="flag">GREEN</span></div>
+<div id="status" class="pan"><b id="clock">--:--:--</b><span id="day"></span><span id="lapw">Lap <b id="lapn">-</b></span><span id="drv"></span><span id="flag">GREEN</span></div>
 <div id="modes" class="pan"><button data-m="overview" title="1">Overview</button><button data-m="follow" title="2">Follow</button><button data-m="chase" title="3">Chase</button><button data-m="cockpit" title="4">Cockpit</button><button id="snd" title="M">Sound off</button><button id="hb" title="H">?</button><button onclick="location.href='../'" title="all pages">Pages</button></div>
 <div id="feed" class="pan"></div>
 <div id="tele" class="pan" title="tap to fold"><div id="spd">0<small>MPH</small></div><div id="gear">N<small>GEAR</small></div>

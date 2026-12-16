@@ -348,7 +348,7 @@ function setMode(m) {
 let SM = false;
 function layout() {
   SM = innerWidth <= 820 || innerHeight <= 520; const b = document.body.classList;
-  b.toggle('sm', SM); b.toggle('nar', innerWidth <= 560);
+  b.toggle('sm', SM); b.toggle('nar', innerWidth <= 560); b.toggle('yt', !!CFG.youtube);
   for (const id of ['tower', 'tele']) { const s = localStorage.getItem('v3d.' + id); $(id).classList.toggle('min', s === null ? SM && id === 'tower' : s === '1'); }
   document.documentElement.style.setProperty('--barh', (SM ? $('bar').offsetHeight + 12 : 104) + 'px');
 }
