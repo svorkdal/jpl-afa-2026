@@ -9,3 +9,12 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
   heart-rate data) and stops if anything is found.
 - Left out on purpose: video files, the Assetto Corsa track model, the review station, the driver game, raw telemetry.
 - Open: car numbers for the two thirds of nearby video cars that have none.
+
+## 16 Dec 2026, later
+
+- Viewer: phone layout (panels fold, touch buttons; cockpit mode puts the video on top and hides our own speed panel).
+- All reports rebuilt with the later findings: race report (local cautions, traffic, passing, target lap), driver notes
+  (laps under a yellow no longer clean, "typical" = clear passes, three new points per driver), ideal line (40 clean
+  laps, per-driver table), traffic page (method notes). Rebuild order: `post_race_analysis/races/Sonoma_AFA_2026/build/README.md`.
+- Open: the claude.ai artifact copies of the race report and driver notes are still the 11 Dec versions.
+
