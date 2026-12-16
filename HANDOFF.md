@@ -18,3 +18,10 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
   laps, per-driver table), traffic page (method notes). Rebuild order: `post_race_analysis/races/Sonoma_AFA_2026/build/README.md`.
 - Open: the claude.ai artifact copies of the race report and driver notes are still the 11 Dec versions.
 
+
+## 16 Dec 2026, evening
+
+- New `identify/` pages (Help identify cars and flags): built by `tools/site/identify_export.py` (plan + media) and `tools/site/identify/`;
+  details in `post_race_analysis/tools/site/README.md`. Holds stills and nine short clips cut from the onboard video.
+- Answers come back as files or as issues titled "Answers: ..."; read them with `tools/site/contrib_import.py --issues`, then rebuild the site.
+- Viewer: the 3D view follows a running clock steered by the YouTube player (it was about 0.15 s behind); `-` / `=` trim it.

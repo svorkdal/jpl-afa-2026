@@ -1,0 +1,30 @@
+{
+ "laps": 288,
+ "boxes": 619465,
+ "tracks": 23352,
+ "hours": 30.2,
+ "share_sure": 0.476,
+ "share_q": 0.143,
+ "by_eye_tracks": 689,
+ "by_eye_answers": 731,
+ "cars": 150,
+ "described": 125,
+ "stations": 19,
+ "passes": 6050,
+ "passes_read": 566,
+ "passes_owner": 200,
+ "passes_maybe": 798,
+ "queue": {
+  "cars": 400,
+  "flags": 216,
+  "service": 160
+ },
+ "db": {
+  "cars.csv": 150,
+  "car_sightings.csv": 7760,
+  "sightings_by_eye.csv": 731,
+  "flag_readings.csv": 6050,
+  "stations.csv": 19
+ },
+ "no_number_tracks": 15592
+}

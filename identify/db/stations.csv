@@ -1,0 +1,20 @@
+station,name,type
+F01,post near T2,post
+F02,post near T3a,post
+F03,post near T4,post
+F04,post near T6 Carousel,post
+F05,post near T6 Carousel,post
+F06,post near T7,post
+F07,post near T6 Carousel,post
+F09,post near T10a,post
+F10,post near T11 hairpin,post
+F11,post near T10 entry,post
+F12,flag board near T2,sign_board
+F13,flag board near T3a,sign_board
+F14,flag board near T4,sign_board
+F15,flag board near T6 Carousel,sign_board
+F17,flag board near T6 Carousel,sign_board
+F18,flag board near T9,sign_board
+F19,flag board near T12,sign_board
+F20,post near T12,post
+F21,flag board near T10a,sign_board
