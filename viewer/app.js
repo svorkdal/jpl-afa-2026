@@ -319,7 +319,7 @@ function updateCamera(dt) {
     const dx = S.pos.x - lastCar.x, dy = S.pos.y - lastCar.y, dz = S.pos.z - lastCar.z;
     if (Math.hypot(dx, dz) < 400) { camera.position.x += dx; camera.position.y += dy; camera.position.z += dz; } else placeCamera();
     controls.target.copy(S.pos);
-    if (mode === 'chase') { const da = S.yaw - lastCar.yaw; if (Math.abs(da) < 1) { V.copy(camera.position).sub(S.pos).applyAxisAngle(THREE.Object3D.DEFAULT_UP, da); camera.position.copy(S.pos).add(V); } }
+    if (mode === 'chase' && lastCar) { const da = S.yaw - lastCar.yaw; if (Math.abs(da) < 1) { V.copy(camera.position).sub(S.pos).applyAxisAngle(THREE.Object3D.DEFAULT_UP, da); camera.position.copy(S.pos).add(V); } }
   }
   lastCar = { x: S.pos.x, y: S.pos.y, z: S.pos.z, yaw: S.yaw };
   controls.update();
@@ -343,8 +343,19 @@ function setMode(m) {
   if (m !== 'cockpit') { $('vid').pause(); $('novid').style.display = 'none'; if ($('yt')) { $('yt').style.display = 'none'; if (ytP && ytReady) ytP.pauseVideo(); } if (was === 'cockpit' || m === 'overview' || was === 'overview') placeCamera(); }
   resize();
 }
+// Small screens: body.sm when either side is short (a phone either way up), body.nar when it is narrow (a phone upright).
+// The CSS in index.html does the layout; --barh is where the panels above the bottom bar start.
+let SM = false;
+function layout() {
+  SM = innerWidth <= 820 || innerHeight <= 520; const b = document.body.classList;
+  b.toggle('sm', SM); b.toggle('nar', innerWidth <= 560);
+  for (const id of ['tower', 'tele']) { const s = localStorage.getItem('v3d.' + id); $(id).classList.toggle('min', s === null ? SM && id === 'tower' : s === '1'); }
+  document.documentElement.style.setProperty('--barh', (SM ? $('bar').offsetHeight + 12 : 104) + 'px');
+}
+function fold(id, on) { $(id).classList.toggle('min', on); try { localStorage.setItem('v3d.' + id, on ? '1' : '0'); } catch (e) { /* private mode */ } }
 function resize() {
-  const ins = mode === 'cockpit', w = ins ? 330 : innerWidth, h = ins ? 210 : innerHeight;
+  layout();
+  const ins = mode === 'cockpit', w = ins ? (SM ? 150 : 330) : innerWidth, h = ins ? (SM ? 96 : 210) : innerHeight;
   world.setSize(w, h, Math.min(2, devicePixelRatio || 1)); camera.aspect = w / h; camera.updateProjectionMatrix(); drawTimeline();
 }
 
@@ -435,8 +446,8 @@ function drawHUD(force) {
   $('day').textContent = day; $('lapn').textContent = lp.rm ?? lp.lap; $('drv').textContent = lp.driver + (lp.pit ? ' · pit lap' : '');
   const cau = D.cautions.filter(c => t >= c.t0 - 5 && t <= c.t1 + 20); const fl = $('flag');
   const full = cau.find(c => c.kind.startsWith('full')), red = cau.find(c => c.kind === 'red flag'), loc = cau.find(c => !c.kind.startsWith('full') && c.kind !== 'red flag');
-  if (red) { fl.className = 'r'; fl.textContent = 'RED FLAG'; } else if (full) { fl.className = 'f'; fl.textContent = 'FULL COURSE YELLOW'; }
-  else if (loc) { const w = loc.board === 'white likely'; fl.className = w ? 'w' : 'y'; fl.textContent = w ? 'BOARD (WHITE LIKELY)' : 'LOCAL YELLOW'; } else { fl.className = ''; fl.textContent = 'GREEN'; }
+  if (red) { fl.className = 'r'; fl.textContent = SM ? 'RED' : 'RED FLAG'; } else if (full) { fl.className = 'f'; fl.textContent = SM ? 'FCY' : 'FULL COURSE YELLOW'; }
+  else if (loc) { const w = loc.board === 'white likely'; fl.className = w ? 'w' : 'y'; fl.textContent = w ? (SM ? 'WHITE?' : 'BOARD (WHITE LIKELY)') : (SM ? 'YELLOW' : 'LOCAL YELLOW'); } else { fl.className = ''; fl.textContent = 'GREEN'; }
   const ck = cau.map(c => c.key).join(); if (ck !== lastCau && cau.length) { const c = cau[cau.length - 1]; toast(`${c.kind}`, `seen: ${c.seen}`, 'c'); } lastCau = ck;
   // order
   const us = { car: '69', meta: META.our, prog: (lp.rm ?? lp.lap) - 1 + clamp((t - lp.t0) / (lp.t1 - lp.t0), 0, 1), us: true };
@@ -450,6 +461,8 @@ function drawHUD(force) {
   }
   $('trows').innerHTML = rows.join('');
   const v = Math.max(8, e.mph * 0.447); const ah = near.filter(n => n.gap > 2).sort((a, b) => a.gap - b.gap).slice(0, 2).reverse(), bh = near.filter(n => n.gap < -2).sort((a, b) => b.gap - a.gap).slice(0, 2);
+  const n1 = ah[ah.length - 1] || bh[0];
+  $('tsum').innerHTML = `▸ <b>P${iu + 1}</b> <span>of ${all.length}</span>` + (n1 ? ` · ${n1.gap > 0 ? '▲' : '▼'} #${n1.c.car} <span>${Math.abs(n1.gap).toFixed(0)} m${n1.src ? '' : ' ~'}</span>` : '');
   $('near').innerHTML = ah.concat(bh).map(n => `<div>${n.gap > 0 ? '▲' : '▼'} #${n.c.car} ${(n.c.meta.name || '').slice(0, 16)}<span>${Math.abs(n.gap).toFixed(0)} m · ${(Math.abs(n.gap) / v).toFixed(1)} s${n.src ? '' : ' ~'}</span></div>`).join('') || '<div><span>no car within 400 m</span></div>';
   // pass events
   const i = bis(D.evT, t) - 1; if (i !== lastEv) { if (i >= 0 && i === lastEv + 1 && t - D.evT[i] < 3) { const ev = D.events[i]; const m = META.cars[ev.car] || {}; toast(`${ev.dir > 0 ? 'Went by' : 'Passed by'} #${ev.car} ${m.name || ''}`, `${ev.turn}${ev.loss != null ? ' · ' + (ev.loss >= 0 ? '+' : '') + ev.loss + ' s' : ''}`, ev.dir > 0 ? '' : 'r'); } lastEv = i; }
@@ -467,8 +480,8 @@ function drawTimeline() {
   for (const c of D.cautions) { const full = c.kind.startsWith('full') || c.kind === 'red flag'; g.fillStyle = c.kind === 'red flag' ? '#c0392b' : full ? '#8b939c' : c.board === 'white likely' ? '#e9edf2' : '#f2a600'; g.fillRect(X(c.t0), full ? 19 : 26, Math.max(2, X(c.t1) - X(c.t0)), full ? 14 : 7); }
   for (const e of D.events) { g.fillStyle = e.dir > 0 ? '#338ced' : '#e76624'; g.fillRect(X(e.t), e.dir > 0 ? 37 : 43, 1.5, 5); }
   for (const l of D.laps) if (l.pit) { g.fillStyle = '#fff'; g.fillRect(X(l.t0), 16, Math.max(1.5, X(l.t1) - X(l.t0)), 2); }
-  g.fillStyle = '#9aa3ae'; const d0 = new Date(D.t0 * 1000); let tick = Math.ceil(D.t0 / 1800) * 1800;
-  for (; tick < D.t0 + D.dur; tick += 1800) { const x = X(tick - D.t0); g.fillRect(x, 50, 1, 4); g.fillText(new Date(tick * 1000).toLocaleTimeString('en-GB', { timeZone: 'America/Los_Angeles', hour: '2-digit', minute: '2-digit' }), x + 3, 58); }
+  g.fillStyle = '#9aa3ae'; const d0 = new Date(D.t0 * 1000); const step = [1800, 3600, 7200].find(s => X(s) >= 46) || 7200; let tick = Math.ceil(D.t0 / step) * step;
+  for (; tick < D.t0 + D.dur; tick += step) { const x = X(tick - D.t0); g.fillRect(x, 50, 1, 4); g.fillText(new Date(tick * 1000).toLocaleTimeString('en-GB', { timeZone: 'America/Los_Angeles', hour: '2-digit', minute: '2-digit' }), x + 3, 58); }
   tlBase = g.getImageData(0, 0, cv.width, cv.height); drawCursor();
 }
 function drawCursor() { const cv = $('tl'); if (!tlBase) return; const g = cv.getContext('2d'); g.putImageData(tlBase, 0, 0); const x = t / D.dur * cv.clientWidth; g.fillStyle = '#fff'; g.fillRect(x - 0.75, 0, 1.5, 50); }
@@ -495,10 +508,22 @@ function bind() {
   $('speed').onchange = e => { speed = +e.target.value; };
   $('daysel').onchange = async e => { await setDay(e.target.value); placeCamera(); };
   for (const b of document.querySelectorAll('#modes button[data-m]')) b.onclick = () => setMode(b.dataset.m);
-  $('snd').onclick = () => { const v = $('vid'); v.muted = !v.muted; $('snd').textContent = v.muted ? 'Sound off' : 'Sound on'; };
+  $('snd').onclick = () => {
+    if (CFG.youtube) { if (!ytP || !ytReady) return; const m = !ytP.isMuted(); if (m) ytP.mute(); else ytP.unMute(); $('snd').textContent = m ? 'Sound off' : 'Sound on'; return; }
+    const v = $('vid'); v.muted = !v.muted; $('snd').textContent = v.muted ? 'Sound off' : 'Sound on';
+  };
+  $('thead').onclick = () => fold('tower', true); $('tsum').onclick = () => fold('tower', false);
+  $('tele').onclick = () => fold('tele', !$('tele').classList.contains('min'));
+  for (const b of document.querySelectorAll('#touch button')) b.onclick = () => {
+    const k = b.dataset.k;
+    if (k === 'e') { const i = bis(D.evT, t + 4); if (i < D.evT.length) seek(D.evT[i] - 6); }
+    else if (k === 'c') { const c = D.cautions.find(c => c.t0 > t + 10); if (c) seek(c.t0 - 8); }
+    else seek(t + (+k));
+  };
   $('hb').onclick = () => { const h = $('help'); h.style.display = h.style.display === 'block' ? 'none' : 'block'; };
   const tl = $('tl'); let drag = false; const at = ev => seek((ev.clientX - tl.getBoundingClientRect().left) / tl.clientWidth * D.dur);
-  tl.onmousedown = ev => { drag = true; at(ev); }; addEventListener('mousemove', ev => { if (drag) at(ev); }); addEventListener('mouseup', () => { drag = false; });
+  tl.onpointerdown = ev => { drag = true; try { tl.setPointerCapture(ev.pointerId); } catch (e) { /* synthetic */ } at(ev); };
+  tl.onpointermove = ev => { if (drag) at(ev); }; tl.onpointerup = tl.onpointercancel = () => { drag = false; };
   addEventListener('wheel', ev => { if (mode === 'cockpit' && ev.deltaY > 0 && ev.target.id !== 'tl') setMode('chase'); }, { passive: true });
   addEventListener('keydown', async ev => {
     if (ev.target.tagName === 'SELECT') return; const k = ev.key;
