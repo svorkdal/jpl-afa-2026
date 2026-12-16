@@ -364,6 +364,18 @@ function resize() {
 let vidId = -1, vidWant = 0, lastSeek = 0;
 // Static site: the race video on YouTube (one position per lap from the video pipeline) stands in for the Garmin files.
 let ytP = null, ytId = '', ytReady = false, ytSeek = 0;
+// The YouTube player reports its time only about 4 times a second (the same number comes back in between), so reading
+// it straight leaves the 3D view up to a quarter of a second behind the picture, in steps.  ytClock runs its own clock
+// at the playback rate and steers it gently onto each new report.  ytLag = seconds added to every report: the report
+// is a little old when it arrives; the - and = keys trim it (kept in localStorage, or ?vlag= in the address).
+let ytE = null, ytLag = +(new URLSearchParams(location.search).get('vlag') ?? localStorage.getItem('v3d.vlag') ?? 0.04);
+if (!isFinite(ytLag)) ytLag = 0.04;
+export function ytClock(E, now, cur, rate, lag) {
+  if (!E) return { v: cur + lag * rate, at: now, last: cur };
+  const dt = Math.min(0.5, Math.max(0, (now - E.at) / 1000)); E.at = now; E.v += dt * rate;
+  if (cur !== E.last) { E.last = cur; const err = cur + lag * rate - E.v; E.v += Math.abs(err) > 0.35 ? err : err * 0.2; }
+  return E;
+}
 function syncYT(now) {
   const L = D.laps.find(l => t >= l.t0 && t < l.t1 && l.yt);
   $('vid').style.display = 'none'; $('ar').style.display = 'none';
@@ -377,10 +389,12 @@ function syncYT(now) {
   if (live) {
     if (ytP.getPlaybackRate() !== speed) ytP.setPlaybackRate(speed);
     if (st !== 1 && st !== 3) ytP.playVideo();
-    if (Math.abs(cur - pos) > 1.5 && now - ytSeek > 1500) { ytP.seekTo(pos, true); ytSeek = now; return false; }
-    if (st === 1 && now - ytSeek > 1500) { t = L.t0 + (cur - L.yt[1]); return true; }             // the video is the clock
+    if (Math.abs(cur - pos) > 1.5 && now - ytSeek > 1500) { ytP.seekTo(pos, true); ytSeek = now; ytE = null; return false; }
+    if (st === 1 && now - ytSeek > 1500) { ytE = ytClock(ytE, now, cur, speed, ytLag); t = L.t0 + (ytE.v - L.yt[1]); return true; }   // the video is the clock
+    ytE = null;
     return false;
   }
+  ytE = null;
   if (st === 1) ytP.pauseVideo();
   if (Math.abs(cur - pos) > 0.5 && now - ytSeek > (playing ? 1200 : 400)) { ytP.seekTo(pos, true); ytSeek = now; }
   return false;
@@ -530,6 +544,7 @@ function bind() {
     if (ev.target.tagName === 'SELECT') return; const k = ev.key;
     if (k === ' ') { ev.preventDefault(); setPlaying(!playing); }
     else if (k === 'ArrowLeft') seek(t - (ev.shiftKey ? 30 : 5)); else if (k === 'ArrowRight') seek(t + (ev.shiftKey ? 30 : 5));
+    else if ((k === '-' || k === '=') && CFG.youtube) { ytLag = Math.round((ytLag + (k === '=' ? 0.05 : -0.05)) * 100) / 100; try { localStorage.setItem('v3d.vlag', ytLag); } catch (e) {} ytE = null; $('note') && ($('note').textContent = `3D view ${ytLag >= 0 ? '+' : ''}${ytLag.toFixed(2)} s against the video`); }
     else if (k === '[') { const i = bis(D.lapT0, t - 2) - 1; seek(D.lapT0[Math.max(0, i)]); } else if (k === ']') { const i = bis(D.lapT0, t); if (i < D.lapT0.length) seek(D.lapT0[i]); }
     else if (k === ',' || k === '.') { const s = $('speed'); s.selectedIndex = clamp(s.selectedIndex + (k === '.' ? 1 : -1), 0, s.options.length - 1); speed = +s.value; }
     else if ('1234'.includes(k)) setMode(['overview', 'follow', 'chase', 'cockpit'][+k - 1]);
