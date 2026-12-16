@@ -1,0 +1,31 @@
+driver,group,corner_passes,line_dev_m,line_dev_p90_m,off_line_share,vmin_delta_mph,brake_shift_m,lift_m,loss_s
+Alex Kershetsky,caution,93,2.011,3.464,0.473,-18.626,0.0,0.0,2.387
+Alex Kershetsky,clean,274,0.978,2.335,0.069,0.0,0.0,0.0,-0.005
+Alex Kershetsky,order change placed here,93,1.629,3.186,0.258,-1.582,0.0,0.0,0.279
+Alex Kershetsky,traffic likely,22,2.156,3.298,0.545,-7.803,0.0,0.0,1.112
+Alex Kershetsky,traffic possible,92,1.309,3.046,0.207,-0.83,0.0,0.0,0.138
+Alex Kershetsky,unknown,4,2.625,3.381,0.5,-18.444,0.0,0.0,1.196
+Alex Laloum,caution,69,2.347,4.46,0.449,-12.316,0.0,0.0,1.7
+Alex Laloum,clean,258,1.027,2.555,0.07,0.0,0.0,0.0,0.0
+Alex Laloum,order change placed here,195,1.872,3.492,0.323,-1.021,0.0,0.0,0.125
+Alex Laloum,traffic likely,12,1.924,4.326,0.5,-9.694,0.0,0.0,0.907
+Alex Laloum,traffic possible,110,1.118,2.536,0.091,0.128,0.0,0.0,-0.009
+Alex Laloum,unknown,2,2.771,2.835,0.0,-27.842,0.0,0.0,1.792
+Josef,caution,108,1.562,3.523,0.185,-9.855,0.0,0.0,1.447
+Josef,clean,368,0.942,2.888,0.071,0.0,0.0,0.0,-0.002
+Josef,order change placed here,248,2.166,3.842,0.242,-1.832,0.0,0.0,0.172
+Josef,traffic likely,36,2.463,4.451,0.389,-6.462,0.0,0.0,0.85
+Josef,traffic possible,173,1.578,3.334,0.139,-0.699,0.0,0.0,0.025
+Josef,unknown,2,2.154,3.088,0.5,-24.937,0.0,0.0,0.86
+Michael Chess,caution,65,1.784,3.158,0.323,-13.604,0.0,0.0,1.5
+Michael Chess,clean,263,0.805,2.038,0.065,0.0,0.0,0.0,0.0
+Michael Chess,order change placed here,119,1.672,2.83,0.336,-2.102,0.0,0.0,0.237
+Michael Chess,traffic likely,24,2.112,2.734,0.667,-7.209,0.0,0.0,0.923
+Michael Chess,traffic possible,99,1.282,2.597,0.273,-0.807,0.0,0.0,0.025
+Michael Chess,unknown,8,2.068,2.457,0.375,-5.587,0.0,0.0,0.544
+Nick,caution,90,2.158,3.809,0.3,-9.871,0.0,0.0,1.192
+Nick,clean,357,1.006,2.634,0.076,0.0,0.0,0.0,-0.0
+Nick,order change placed here,213,2.126,3.522,0.315,-1.23,0.0,0.0,0.169
+Nick,traffic likely,27,2.452,4.175,0.481,-10.83,0.0,0.0,0.925
+Nick,traffic possible,138,1.442,3.088,0.167,-0.927,0.0,0.0,0.044
+Nick,unknown,8,2.633,3.185,0.375,-9.752,0.0,0.0,0.917

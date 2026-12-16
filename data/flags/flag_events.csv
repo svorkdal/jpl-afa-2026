@@ -1,0 +1,255 @@
+station,type,what,day,first,last,laps,n,drivers,rm
+F12,sign_board,board_lit/yellow,Sat,Sat 10:12:13,Sat 10:15:43,3 4,2,Alex Kershetsky,green/near an FCY edge
+F01,post,yellow,Sat,Sat 10:12:13,Sat 10:12:13,3,1,Alex Kershetsky,green
+F10,post,board_lit,Sat,Sat 10:14:17,Sat 10:14:17,3,1,Alex Kershetsky,near an FCY edge
+F02,post,white,Sat,Sat 10:15:58,Sat 10:15:58,4,1,Alex Kershetsky,near an FCY edge
+F13,sign_board,board_lit,Sat,Sat 10:15:58,Sat 10:15:58,4,1,Alex Kershetsky,near an FCY edge
+F14,sign_board,yellow,Sat,Sat 10:16:04,Sat 10:16:04,4,1,Alex Kershetsky,near an FCY edge
+F03,post,yellow,Sat,Sat 10:16:04,Sat 10:16:04,4,1,Alex Kershetsky,near an FCY edge
+F15,sign_board,yellow,Sat,Sat 10:16:23,Sat 10:25:54,4 6,2,Alex Kershetsky,near an FCY edge
+F04,post,yellow,Sat,Sat 10:16:23,Sat 10:25:54,4 6,2,Alex Kershetsky,near an FCY edge
+F05,post,board_lit,Sat,Sat 10:16:33,Sat 10:16:33,4,1,Alex Kershetsky,near an FCY edge
+F17,sign_board,board_lit,Sat,Sat 10:16:34,Sat 10:16:34,4,1,Alex Kershetsky,near an FCY edge
+F21,sign_board,board_lit,Sat,Sat 10:37:13,Sat 10:37:13,10,1,Alex Kershetsky,green
+F09,post,yellow,Sat,Sat 10:37:16,Sat 10:37:16,10,1,Alex Kershetsky,green
+F10,post,board_lit,Sat,Sat 10:37:38,Sat 10:37:38,10,1,Alex Kershetsky,green
+F07,post,yellow,Sat,Sat 10:39:43,Sat 10:39:50,11 11,2,Alex Kershetsky,green
+F18,sign_board,yellow,Sat,Sat 10:39:44,Sat 10:39:44,11,1,Alex Kershetsky,green
+F11,post,yellow,Sat,Sat 10:40:30,Sat 10:40:30,11,1,Alex Kershetsky,green
+F14,sign_board,other_flag,Sat,Sat 10:41:46,Sat 10:41:46,12,1,Alex Kershetsky,green
+F03,post,other_flag,Sat,Sat 10:41:46,Sat 10:41:46,12,1,Alex Kershetsky,green
+F04,post,yellow,Sat,Sat 10:44:39,Sat 10:44:39,13,1,Alex Kershetsky,near an FCY edge
+F15,sign_board,yellow,Sat,Sat 10:44:39,Sat 10:44:39,13,1,Alex Kershetsky,near an FCY edge
+F05,post,board_lit,Sat,Sat 10:44:51,Sat 10:44:51,13,1,Alex Kershetsky,near an FCY edge
+F17,sign_board,board_lit,Sat,Sat 10:44:52,Sat 10:44:52,13,1,Alex Kershetsky,near an FCY edge
+F21,sign_board,board_lit,Sat,Sat 10:46:48,Sat 10:46:48,13,1,Alex Kershetsky,near an FCY edge
+F09,post,yellow,Sat,Sat 10:46:49,Sat 10:46:49,13,1,Alex Kershetsky,near an FCY edge
+F10,post,board_lit,Sat,Sat 10:47:02,Sat 10:47:02,13,1,Alex Kershetsky,near an FCY edge
+F11,post,yellow,Sat,Sat 11:18:46,Sat 11:18:46,20,1,Alex Kershetsky,near an FCY edge
+F09,post,white,Sat,Sat 11:19:01,Sat 11:19:01,20,1,Alex Kershetsky,green
+F19,sign_board,yellow,Sat,Sat 11:24:30,Sat 11:24:30,22,1,Alex Kershetsky,green
+F20,post,yellow,Sat,Sat 11:24:30,Sat 11:24:30,22,1,Alex Kershetsky,green
+F12,sign_board,yellow,Sat,Sat 11:25:01,Sat 11:25:01,23,1,Alex Kershetsky,green
+F01,post,yellow,Sat,Sat 11:25:01,Sat 11:25:01,23,1,Alex Kershetsky,green
+F13,sign_board,yellow,Sat,Sat 11:25:28,Sat 11:25:28,23,1,Alex Kershetsky,green
+F02,post,yellow,Sat,Sat 11:25:28,Sat 11:25:28,23,1,Alex Kershetsky,green
+F04,post,yellow,Sat,Sat 11:28:24,Sat 11:28:24,24,1,Alex Kershetsky,green
+F06,post,yellow,Sat,Sat 11:31:49,Sat 11:31:49,25,1,Alex Kershetsky,near an FCY edge
+F18,sign_board,yellow,Sat,Sat 11:32:20,Sat 11:32:20,25,1,Alex Kershetsky,near an FCY edge
+F07,post,yellow,Sat,Sat 11:32:21,Sat 11:32:21,25,1,Alex Kershetsky,near an FCY edge
+F11,post,other_flag,Sat,Sat 11:32:36,Sat 11:32:36,25,1,Alex Kershetsky,near an FCY edge
+F20,post,yellow,Sat,Sat 11:46:14,Sat 11:46:14,28,1,Alex Kershetsky,near an FCY edge
+F19,sign_board,yellow,Sat,Sat 11:46:14,Sat 11:46:14,28,1,Alex Kershetsky,near an FCY edge
+F11,post,yellow,Sat,Sat 11:51:54,Sat 11:51:54,30,1,Alex Kershetsky,green
+F21,sign_board,board_lit,Sat,Sat 11:59:25,Sat 11:59:25,33,1,Alex Kershetsky,green
+F09,post,yellow,Sat,Sat 11:59:27,Sat 12:02:59,33 34,2,Alex Kershetsky,green/near an FCY edge
+F10,post,board_lit,Sat,Sat 11:59:49,Sat 11:59:49,33,1,Alex Kershetsky,green
+F06,post,yellow,Sat,Sat 12:01:48,Sat 12:05:10,34 35,2,Alex Kershetsky,green/near an FCY edge
+F05,post,board_lit,Sat,Sat 12:04:41,Sat 12:04:41,35,1,Alex Kershetsky,near an FCY edge
+F17,sign_board,board_lit,Sat,Sat 12:04:42,Sat 12:04:42,35,1,Alex Kershetsky,near an FCY edge
+F20,post,yellow,Sat,Sat 12:18:52,Sat 12:27:14,38 40 41,3,Alex Kershetsky,green/near an FCY edge
+F19,sign_board,yellow,Sat,Sat 12:18:52,Sat 12:27:14,38 40 41,3,Alex Kershetsky,green/near an FCY edge
+F10,post,board_lit,Sat,Sat 12:26:29,Sat 12:26:29,41,1,Alex Kershetsky,green
+F14,sign_board,yellow,Sat,Sat 12:33:07,Sat 12:33:07,44,1,Alex Kershetsky,green
+F03,post,yellow,Sat,Sat 12:33:07,Sat 12:33:07,44,1,Alex Kershetsky,green
+F04,post,yellow,Sat,Sat 12:33:30,Sat 12:33:30,44,1,Alex Kershetsky,green
+F15,sign_board,yellow,Sat,Sat 12:33:30,Sat 12:33:30,44,1,Alex Kershetsky,green
+F06,post,white,Sat,Sat 12:34:05,Sat 12:34:05,44,1,Alex Kershetsky,green
+F11,post,yellow,Sat,Sat 12:34:47,Sat 12:34:47,44,1,Alex Kershetsky,green
+F12,sign_board,yellow,Sat,Sat 12:40:36,Sat 12:40:36,47,1,Alex Kershetsky,green
+F01,post,yellow,Sat,Sat 12:40:36,Sat 12:40:36,47,1,Alex Kershetsky,green
+F02,post,yellow,Sat,Sat 12:40:57,Sat 12:40:57,47,1,Alex Kershetsky,green
+F13,sign_board,yellow,Sat,Sat 12:40:57,Sat 12:40:57,47,1,Alex Kershetsky,green
+F21,sign_board,board_lit,Sat,Sat 12:49:56,Sat 12:49:56,50,1,Alex Kershetsky,green
+F09,post,yellow,Sat,Sat 12:49:58,Sat 12:49:58,50,1,Alex Kershetsky,green
+F18,sign_board,board_lit,Sat,Sat 12:52:03,Sat 12:57:35,51 53,2,Alex Kershetsky,green/near an FCY edge
+F07,post,board_lit/yellow,Sat,Sat 12:52:03,Sat 12:57:36,51 53,2,Alex Kershetsky,green/near an FCY edge
+F11,post,yellow,Sat,Sat 12:52:22,Sat 12:58:12,51 53,2,Alex Kershetsky,green/near an FCY edge
+F04,post,yellow,Sat,Sat 12:59:47,Sat 12:59:47,54,1,Alex Kershetsky,near an FCY edge
+F15,sign_board,yellow,Sat,Sat 12:59:47,Sat 12:59:47,54,1,Alex Kershetsky,near an FCY edge
+F05,post,board_lit,Sat,Sat 12:59:56,Sat 12:59:56,54,1,Alex Kershetsky,near an FCY edge
+F17,sign_board,board_lit,Sat,Sat 12:59:56,Sat 12:59:56,54,1,Alex Kershetsky,near an FCY edge
+F06,post,yellow,Sat,Sat 13:10:25,Sat 13:10:25,55,1,Nick,near an FCY edge
+F18,sign_board,board_lit,Sat,Sat 13:13:17,Sat 13:13:17,56,1,Nick,near an FCY edge
+F07,post,white,Sat,Sat 13:13:18,Sat 13:13:18,56,1,Nick,near an FCY edge
+F09,post,yellow,Sat,Sat 13:13:39,Sat 13:19:03,56 57 58,3,Nick,green/near an FCY edge
+F21,sign_board,board_lit,Sat,Sat 13:16:14,Sat 13:16:14,57,1,Nick,green
+F10,post,board_lit,Sat,Sat 13:16:35,Sat 13:16:35,57,1,Nick,green
+F01,post,white,Sat,Sat 13:17:18,Sat 13:17:18,58,1,Nick,green
+F21,sign_board,board_lit,Sat,Sat 13:26:28,Sat 13:28:57,61 62,2,Nick,green
+F11,post,yellow,Sat,Sat 13:35:49,Sat 13:35:49,65,1,Nick,green
+F06,post,yellow,Sat,Sat 13:42:55,Sat 13:42:55,68,1,Nick,green
+F04,post,yellow,Sat,Sat 13:44:52,Sat 13:44:52,69,1,Nick,green
+F15,sign_board,yellow,Sat,Sat 13:44:52,Sat 13:44:52,69,1,Nick,green
+F05,post,board_lit,Sat,Sat 13:45:17,Sat 13:45:17,69,1,Nick,green
+F14,sign_board,yellow,Sat,Sat 13:47:56,Sat 13:47:56,70,1,Nick,green
+F03,post,yellow,Sat,Sat 13:47:56,Sat 13:47:56,70,1,Nick,green
+F06,post,yellow,Sat,Sat 13:53:20,Sat 13:53:20,72,1,Nick,near an FCY edge
+F10,post,board_lit,Sat,Sat 14:06:19,Sat 14:06:19,75,1,Nick,near an FCY edge
+F11,post,yellow,Sat,Sat 14:13:11,Sat 14:13:11,78,1,Nick,green
+F20,post,yellow,Sat,Sat 14:21:30,Sat 14:21:30,81,1,Nick,green
+F09,post,white,Sat,Sat 14:25:44,Sat 14:25:44,83,1,Nick,green
+F04,post,other_flag,Sat,Sat 14:36:49,Sat 14:36:49,88,1,Nick,green
+F15,sign_board,other_flag,Sat,Sat 14:36:50,Sat 14:36:50,88,1,Nick,green
+F06,post,white/yellow,Sat,Sat 14:44:26,Sat 14:46:52,91 92,2,Nick,green
+F04,post,other_flag,Sat,Sat 14:53:29,Sat 14:53:29,95,1,Nick,green
+F15,sign_board,other_flag,Sat,Sat 14:53:29,Sat 14:55:44,95 96,2,Nick,green
+F06,post,board_lit/yellow,Sat,Sat 15:05:18,Sat 15:17:29,100 101 102 104 105,5,Nick,green
+F21,sign_board,board_lit,Sat,Sat 15:11:03,Sat 15:11:03,102,1,Nick,green
+F18,sign_board,board_lit,Sat,Sat 15:15:27,Sat 15:15:27,104,1,Nick,green
+F02,post,other_flag,Sat,Sat 15:16:44,Sat 15:16:44,105,1,Nick,green
+F13,sign_board,other_flag,Sat,Sat 15:16:44,Sat 15:16:44,105,1,Nick,green
+F07,post,yellow,Sat,Sat 15:17:55,Sat 15:17:55,105,1,Nick,green
+F04,post,yellow,Sat,Sat 15:26:25,Sat 15:26:25,109,1,Nick,green
+F15,sign_board,yellow,Sat,Sat 15:26:25,Sat 15:26:25,109,1,Nick,green
+F06,post,yellow,Sat,Sat 15:44:17,Sat 15:52:35,114 115 117,3,Josef,green
+F18,sign_board,board_lit,Sat,Sat 15:52:59,Sat 15:52:59,117,1,Josef,green
+F07,post,yellow,Sat,Sat 15:53:00,Sat 15:53:00,117,1,Josef,green
+F11,post,yellow,Sat,Sat 16:00:05,Sat 16:00:05,120,1,Josef,green
+F18,sign_board,board_lit,Sat,Sat 16:02:25,Sat 16:02:25,121,1,Josef,green
+F07,post,yellow,Sat,Sat 16:02:26,Sat 16:02:26,121,1,Josef,green
+F04,post,yellow,Sat,Sat 16:08:52,Sat 16:08:52,124,1,Josef,green
+F14,sign_board,yellow,Sat,Sat 16:11:55,Sat 16:11:55,125,1,Josef,green
+F03,post,yellow,Sat,Sat 16:11:55,Sat 16:11:55,125,1,Josef,green
+F20,post,yellow,Sun,Sun 09:03:34,Sun 09:03:34,132,1,Josef,green
+F19,sign_board,yellow,Sun,Sun 09:03:34,Sun 09:03:34,132,1,Josef,green
+F12,sign_board,yellow,Sun,Sun 09:03:56,Sun 09:03:56,132,1,Josef,green
+F01,post,yellow,Sun,Sun 09:03:56,Sun 09:03:56,132,1,Josef,green
+F02,post,yellow,Sun,Sun 09:04:13,Sun 09:04:13,132,1,Josef,green
+F13,sign_board,yellow,Sun,Sun 09:04:14,Sun 09:04:14,132,1,Josef,green
+F14,sign_board,yellow,Sun,Sun 09:04:20,Sun 09:04:20,132,1,Josef,green
+F03,post,yellow,Sun,Sun 09:04:20,Sun 09:04:20,132,1,Josef,green
+F04,post,yellow,Sun,Sun 09:04:40,Sun 09:04:40,132,1,Josef,green
+F15,sign_board,yellow,Sun,Sun 09:04:40,Sun 09:04:40,132,1,Josef,green
+F05,post,board_lit,Sun,Sun 09:04:54,Sun 09:04:54,132,1,Josef,green
+F17,sign_board,board_lit,Sun,Sun 09:04:56,Sun 09:04:56,132,1,Josef,green
+F06,post,yellow,Sun,Sun 09:05:51,Sun 09:05:51,132,1,Josef,green
+F18,sign_board,board_lit,Sun,Sun 09:06:17,Sun 09:06:17,132,1,Josef,green
+F11,post,yellow,Sun,Sun 09:06:31,Sun 09:06:31,132,1,Josef,green
+F21,sign_board,board_lit,Sun,Sun 09:06:46,Sun 09:06:46,132,1,Josef,green
+F10,post,board_lit,Sun,Sun 09:07:01,Sun 09:07:01,132,1,Josef,green
+F13,sign_board,yellow,Sun,Sun 09:17:26,Sun 09:17:26,137,1,Alex Laloum,green
+F02,post,yellow,Sun,Sun 09:17:26,Sun 09:17:26,137,1,Alex Laloum,green
+F14,sign_board,yellow,Sun,Sun 09:17:34,Sun 09:20:13,137 138,2,Alex Laloum,green
+F03,post,yellow,Sun,Sun 09:17:34,Sun 09:20:13,137 138,2,Alex Laloum,green
+F11,post,yellow,Sun,Sun 09:18:50,Sun 09:18:50,137,1,Alex Laloum,green
+F17,sign_board,board_lit,Sun,Sun 09:25:22,Sun 09:28:25,140 141,2,Alex Laloum,green
+F11,post,yellow,Sun,Sun 09:26:09,Sun 09:26:09,140,1,Alex Laloum,green
+F19,sign_board,yellow,Sun,Sun 09:26:58,Sun 09:30:19,140 141,2,Alex Laloum,green
+F20,post,yellow,Sun,Sun 09:26:58,Sun 09:30:19,140 141,2,Alex Laloum,green
+F04,post,yellow,Sun,Sun 09:28:16,Sun 09:36:42,141 142 143 144,4,Alex Laloum,green
+F15,sign_board,board_lit/yellow,Sun,Sun 09:28:16,Sun 09:36:43,141 142 143 144,4,Alex Laloum,green
+F05,post,board_lit,Sun,Sun 09:28:24,Sun 09:28:24,141,1,Alex Laloum,green
+F10,post,board_lit,Sun,Sun 09:29:40,Sun 09:29:40,141,1,Alex Laloum,green
+F06,post,white,Sun,Sun 09:37:49,Sun 09:37:49,144,1,Alex Laloum,green
+F18,sign_board,board_lit,Sun,Sun 09:38:15,Sun 09:38:15,144,1,Alex Laloum,green
+F07,post,white,Sun,Sun 09:38:15,Sun 09:38:15,144,1,Alex Laloum,green
+F21,sign_board,board_lit,Sun,Sun 09:38:43,Sun 09:38:43,144,1,Alex Laloum,green
+F09,post,white,Sun,Sun 09:38:45,Sun 09:38:45,144,1,Alex Laloum,green
+F10,post,board_lit,Sun,Sun 09:43:24,Sun 09:43:24,146,1,Alex Laloum,near an FCY edge
+F19,sign_board,yellow,Sun,Sun 09:43:51,Sun 09:43:51,146,1,Alex Laloum,near an FCY edge
+F20,post,yellow,Sun,Sun 09:43:51,Sun 09:43:51,146,1,Alex Laloum,near an FCY edge
+F12,sign_board,yellow,Sun,Sun 09:44:15,Sun 09:44:15,147,1,Alex Laloum,near an FCY edge
+F01,post,yellow,Sun,Sun 09:44:15,Sun 09:44:15,147,1,Alex Laloum,near an FCY edge
+F18,sign_board,board_lit,Sun,Sun 10:00:39,Sun 10:00:39,151,1,Alex Laloum,near an FCY edge
+F07,post,yellow,Sun,Sun 10:00:40,Sun 10:00:40,151,1,Alex Laloum,near an FCY edge
+F11,post,yellow,Sun,Sun 10:00:56,Sun 10:00:56,151,1,Alex Laloum,near an FCY edge
+F01,post,yellow,Sun,Sun 10:18:02,Sun 10:18:02,159,1,Alex Laloum,green
+F12,sign_board,yellow,Sun,Sun 10:18:02,Sun 10:18:02,159,1,Alex Laloum,green
+F13,sign_board,yellow,Sun,Sun 10:18:22,Sun 10:18:22,159,1,Alex Laloum,green
+F02,post,yellow,Sun,Sun 10:18:22,Sun 10:18:22,159,1,Alex Laloum,green
+F06,post,yellow,Sun,Sun 10:23:47,Sun 10:23:47,161,1,Alex Laloum,green
+F18,sign_board,board_lit,Sun,Sun 10:24:10,Sun 10:24:10,161,1,Alex Laloum,green
+F07,post,yellow,Sun,Sun 10:24:11,Sun 10:24:11,161,1,Alex Laloum,green
+F11,post,yellow,Sun,Sun 10:24:24,Sun 10:24:24,161,1,Alex Laloum,green
+F13,sign_board,board_lit/yellow,Sun,Sun 10:36:54,Sun 10:44:05,167 168 169 170,4,Alex Laloum,green
+F02,post,yellow,Sun,Sun 10:36:54,Sun 10:44:05,167 168 170,3,Alex Laloum,green
+F03,post,yellow,Sun,Sun 10:37:00,Sun 10:44:16,167 168 170,3,Alex Laloum,green
+F14,sign_board,yellow,Sun,Sun 10:37:00,Sun 10:44:16,167 168 170,3,Alex Laloum,green
+F21,sign_board,board_lit,Sun,Sun 10:45:56,Sun 10:45:56,170,1,Alex Laloum,green
+F10,post,board_lit,Sun,Sun 10:46:08,Sun 10:46:08,170,1,Alex Laloum,green
+F02,post,yellow,Sun,Sun 10:56:10,Sun 10:58:39,175 176,2,Alex Laloum,green/near an FCY edge
+F13,sign_board,yellow,Sun,Sun 10:56:10,Sun 10:58:39,175 176,2,Alex Laloum,green/near an FCY edge
+F14,sign_board,board_lit/yellow,Sun,Sun 10:56:18,Sun 10:58:46,175 176,2,Alex Laloum,green/near an FCY edge
+F03,post,yellow,Sun,Sun 10:56:18,Sun 10:58:46,175 176,2,Alex Laloum,green/near an FCY edge
+F04,post,yellow,Sun,Sun 10:56:36,Sun 10:59:03,175 176,2,Alex Laloum,green/near an FCY edge
+F15,sign_board,board_lit/yellow,Sun,Sun 10:56:36,Sun 10:59:03,175 176,2,Alex Laloum,green/near an FCY edge
+F18,sign_board,board_lit,Sun,Sun 10:59:55,Sun 10:59:55,176,1,Alex Laloum,near an FCY edge
+F07,post,board_lit,Sun,Sun 10:59:56,Sun 10:59:56,176,1,Alex Laloum,near an FCY edge
+F11,post,yellow,Sun,Sun 11:00:09,Sun 11:00:09,176,1,Alex Laloum,near an FCY edge
+F21,sign_board,board_lit,Sun,Sun 11:00:25,Sun 11:00:25,176,1,Alex Laloum,near an FCY edge
+F09,post,yellow,Sun,Sun 11:00:27,Sun 11:00:27,176,1,Alex Laloum,near an FCY edge
+F12,sign_board,yellow,Sun,Sun 11:22:10,Sun 11:24:28,184 185,2,Alex Laloum,green/near an FCY edge
+F01,post,yellow,Sun,Sun 11:22:11,Sun 11:24:28,184 185,2,Alex Laloum,green/near an FCY edge
+F13,sign_board,board_lit/yellow,Sun,Sun 11:22:23,Sun 11:24:49,184 185,2,Alex Laloum,green/near an FCY edge
+F02,post,yellow,Sun,Sun 11:22:23,Sun 11:24:49,184 185,2,Alex Laloum,green/near an FCY edge
+F21,sign_board,board_lit,Sun,Sun 11:26:14,Sun 11:44:08,185 187 189,3,"Alex Laloum, Michael Chess",green/near an FCY edge
+F10,post,board_lit,Sun,Sun 11:26:26,Sun 11:26:26,185,1,Alex Laloum,near an FCY edge
+F09,post,yellow,Sun,Sun 11:39:12,Sun 11:44:10,187 189,2,Michael Chess,green/near an FCY edge
+F11,post,yellow,Sun,Sun 11:46:39,Sun 11:46:39,190,1,Michael Chess,green
+F01,post,white,Sun,Sun 11:47:56,Sun 11:47:56,191,1,Michael Chess,green
+F06,post,yellow,Sun,Sun 11:49:01,Sun 11:52:09,191 192,2,Michael Chess,green
+F06,post,yellow,Sun,Sun 12:26:06,Sun 12:29:52,203 204,2,Michael Chess,green
+F18,sign_board,board_lit,Sun,Sun 12:26:31,Sun 12:30:25,203 204,2,Michael Chess,green
+F07,post,yellow,Sun,Sun 12:26:31,Sun 12:30:26,203 204,2,Michael Chess,green
+F14,sign_board,yellow,Sun,Sun 12:27:57,Sun 12:27:57,204,1,Michael Chess,green
+F03,post,yellow,Sun,Sun 12:27:57,Sun 12:27:57,204,1,Michael Chess,green
+F04,post,yellow,Sun,Sun 12:28:28,Sun 12:28:28,204,1,Michael Chess,green
+F15,sign_board,board_lit,Sun,Sun 12:28:28,Sun 12:28:28,204,1,Michael Chess,green
+F21,sign_board,board_lit,Sun,Sun 12:31:00,Sun 12:31:00,204,1,Michael Chess,green
+F09,post,yellow,Sun,Sun 12:31:02,Sun 12:31:02,204,1,Michael Chess,green
+F10,post,board_lit,Sun,Sun 12:31:19,Sun 12:31:19,204,1,Michael Chess,green
+F18,sign_board,board_lit/yellow,Sun,Sun 12:56:52,Sun 13:04:07,215 216 217 218,4,Michael Chess,green/near an FCY edge
+F07,post,yellow,Sun,Sun 12:56:53,Sun 13:04:07,215 216 217 218,4,Michael Chess,green/near an FCY edge
+F11,post,yellow,Sun,Sun 12:57:08,Sun 13:02:15,215 216 217,3,Michael Chess,green/near an FCY edge
+F10,post,board_lit,Sun,Sun 13:22:27,Sun 13:22:27,219,1,Michael Chess,near an FCY edge
+F06,post,yellow,Sun,Sun 13:35:37,Sun 13:38:20,225 226,2,Michael Chess,green
+F14,sign_board,yellow,Sun,Sun 13:40:18,Sun 13:40:18,227,1,Michael Chess,green
+F03,post,yellow,Sun,Sun 13:40:18,Sun 13:40:18,227,1,Michael Chess,green
+F04,post,yellow,Sun,Sun 13:40:42,Sun 13:40:42,227,1,Michael Chess,green
+F15,sign_board,yellow,Sun,Sun 13:40:43,Sun 13:40:43,227,1,Michael Chess,green
+F21,sign_board,board_lit,Sun,Sun 13:42:15,Sun 13:42:15,227,1,Michael Chess,green
+F10,post,board_lit,Sun,Sun 13:42:32,Sun 13:42:32,227,1,Michael Chess,green
+F19,sign_board,yellow,Sun,Sun 13:42:56,Sun 13:48:08,227 228 229,3,Michael Chess,green/near an FCY edge
+F20,post,yellow,Sun,Sun 13:42:56,Sun 13:48:08,227 228 229,3,Michael Chess,green/near an FCY edge
+F12,sign_board,board_lit,Sun,Sun 13:48:31,Sun 13:48:31,230,1,Michael Chess,near an FCY edge
+F01,post,yellow,Sun,Sun 13:48:31,Sun 13:48:31,230,1,Michael Chess,near an FCY edge
+F13,sign_board,board_lit,Sun,Sun 13:48:47,Sun 13:48:47,230,1,Michael Chess,near an FCY edge
+F02,post,yellow,Sun,Sun 13:48:47,Sun 13:48:47,230,1,Michael Chess,near an FCY edge
+F11,post,yellow,Sun,Sun 14:15:19,Sun 14:15:19,236,1,Michael Chess,near an FCY edge
+F21,sign_board,board_lit,Sun,Sun 14:32:02,Sun 14:32:02,241,1,Josef,green
+F09,post,yellow,Sun,Sun 14:32:04,Sun 14:32:04,241,1,Josef,green
+F18,sign_board,board_lit,Sun,Sun 14:52:31,Sun 14:57:04,250 252,2,Josef,green/near an FCY edge
+F07,post,yellow,Sun,Sun 14:52:32,Sun 14:57:05,250 252,2,Josef,green/near an FCY edge
+F20,post,yellow,Sun,Sun 14:57:57,Sun 14:57:57,252,1,Josef,near an FCY edge
+F19,sign_board,yellow,Sun,Sun 14:57:57,Sun 14:57:57,252,1,Josef,near an FCY edge
+F04,post,yellow,Sun,Sun 15:10:38,Sun 15:10:38,256,1,Josef,near an FCY edge
+F15,sign_board,yellow,Sun,Sun 15:10:38,Sun 15:10:38,256,1,Josef,near an FCY edge
+F05,post,board_lit,Sun,Sun 15:10:54,Sun 15:10:54,256,1,Josef,near an FCY edge
+F17,sign_board,board_lit,Sun,Sun 15:10:55,Sun 15:10:55,256,1,Josef,near an FCY edge
+F18,sign_board,yellow,Sun,Sun 15:16:21,Sun 15:16:21,258,1,Josef,green
+F07,post,yellow,Sun,Sun 15:16:22,Sun 15:16:22,258,1,Josef,green
+F12,sign_board,yellow,Sun,Sun 15:19:39,Sun 15:19:39,260,1,Josef,green
+F01,post,yellow,Sun,Sun 15:19:39,Sun 15:19:39,260,1,Josef,green
+F12,sign_board,yellow,Sun,Sun 15:26:40,Sun 15:31:24,263 264 265,3,Josef,green/near an FCY edge
+F01,post,yellow,Sun,Sun 15:26:40,Sun 15:31:24,263 264 265,3,Josef,green/near an FCY edge
+F06,post,yellow,Sun,Sun 15:29:54,Sun 15:29:54,264,1,Josef,near an FCY edge
+F04,post,board_lit,Sun,Sun 15:32:03,Sun 15:32:03,265,1,Josef,near an FCY edge
+F21,sign_board,board_lit,Sun,Sun 15:40:24,Sun 15:40:24,267,1,Josef,near an FCY edge
+F09,post,yellow,Sun,Sun 15:40:25,Sun 15:40:25,267,1,Josef,near an FCY edge
+F10,post,board_lit,Sun,Sun 15:40:38,Sun 15:40:38,267,1,Josef,near an FCY edge
+F02,post,yellow,Sun,Sun 15:59:36,Sun 15:59:36,276,1,Josef,green
+F14,sign_board,board_lit/yellow,Sun,Sun 15:59:44,Sun 16:04:33,276 277 278,3,Josef,green
+F13,sign_board,board_lit,Sun,Sun 16:04:24,Sun 16:04:24,278,1,Josef,green
+F03,post,yellow,Sun,Sun 16:04:33,Sun 16:04:33,278,1,Josef,green
+F09,post,yellow,Sun,Sun 16:12:41,Sun 16:12:41,281,1,Josef,green
+F10,post,board_lit,Sun,Sun 16:12:55,Sun 16:12:55,281,1,Josef,green
+F06,post,yellow,Sun,Sun 16:19:32,Sun 16:22:35,284 285,2,Josef,green
+F21,sign_board,board_lit,Sun,Sun 16:20:13,Sun 16:20:13,284,1,Josef,green
+F09,post,yellow,Sun,Sun 16:20:15,Sun 16:26:04,284 286,2,Josef,green
+F10,post,board_lit,Sun,Sun 16:20:33,Sun 16:20:33,284,1,Josef,green
+F14,sign_board,board_lit,Sun,Sun 16:24:16,Sun 16:24:16,286,1,Josef,green
+F03,post,yellow,Sun,Sun 16:24:16,Sun 16:27:27,286 287,2,Josef,green
+F04,post,yellow,Sun,Sun 16:24:31,Sun 16:24:31,286,1,Josef,green
+F15,sign_board,yellow,Sun,Sun 16:24:31,Sun 16:24:31,286,1,Josef,green
+F11,post,yellow,Sun,Sun 16:25:47,Sun 16:25:47,286,1,Josef,green

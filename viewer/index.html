@@ -1,0 +1,76 @@
+<!doctype html>
+
+<html lang="en"><head><meta charset="utf-8">
+<title>Race viewer 3D: Sonoma AFA 2026</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#07090c;--pan:rgba(12,15,20,.78);--ln:rgba(255,255,255,.12);--tx:#eef1f5;--mu:#9aa3ae;--ac:#ffd23f;--a:#338ced;--b:#e76624;--c:#00a888;--y:#f2a600}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);overflow:hidden;font:13px/1.35 -apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#gl.inset{inset:auto 14px 104px auto;width:330px;height:210px;border-radius:12px;border:1px solid var(--ln);box-shadow:0 8px 30px rgba(0,0,0,.5);z-index:4}
+#vid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:none}
+#novid{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mu);font-size:18px;background:#000}
+#ar{position:absolute;inset:0;pointer-events:none;display:none;z-index:2}
+.box{position:absolute;border:1.5px solid rgba(255,255,255,.0);border-radius:4px}
+.box i{position:absolute;width:10px;height:10px;border:2px solid var(--ac)}.box i:nth-child(1){left:-1px;top:-1px;border-right:0;border-bottom:0}
+.box i:nth-child(2){right:-1px;top:-1px;border-left:0;border-bottom:0}.box i:nth-child(3){left:-1px;bottom:-1px;border-right:0;border-top:0}.box i:nth-child(4){right:-1px;bottom:-1px;border-left:0;border-top:0}
+.box.q i{border-color:rgba(255,255,255,.55)}
+.box b{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;background:rgba(10,12,16,.82);border-radius:6px;padding:2px 7px;font-weight:600;font-size:12px;letter-spacing:.2px}
+.box b u{text-decoration:none;color:var(--mu);font-weight:400;margin-left:5px}.box b em{font-style:normal;display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+#labels{position:absolute;inset:0;pointer-events:none;z-index:3}
+.lab{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:11px;font-weight:600;padding:1px 6px;border-radius:5px;background:rgba(10,12,16,.8);border:1px solid transparent}
+.lab.p{background:rgba(10,12,16,.45);border-color:var(--ln);font-weight:500;color:#cfd5dc}.lab.us{background:var(--ac);color:#111}
+.lab em{font-style:normal;display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:4px}
+.pan{position:absolute;background:var(--pan);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:12px;z-index:5}
+#status{left:50%;top:12px;transform:translateX(-50%);padding:7px 14px;display:flex;gap:14px;align-items:center;font-variant-numeric:tabular-nums}
+#status b{font-size:15px}#flag{padding:2px 9px;border-radius:10px;font-weight:700;font-size:11px;letter-spacing:.6px;background:#1c8a4a}
+#flag.y{background:var(--y);color:#111}#flag.f{background:#d9a400;color:#111}#flag.r{background:#c0392b}#flag.w{background:#e9edf2;color:#111}
+#tower{left:12px;top:12px;width:236px;padding:6px 0;font-variant-numeric:tabular-nums}
+#tower h4{margin:0 10px 4px;font-size:10px;letter-spacing:1px;color:var(--mu);font-weight:600}
+.tr{display:grid;grid-template-columns:24px 8px 34px 1fr 46px;gap:4px;padding:2px 10px;align-items:center;font-size:12px}
+.tr.us{background:rgba(255,210,63,.16)}.tr span:nth-child(1){color:var(--mu);text-align:right}.tr span:nth-child(3){font-weight:700}
+.tr span:nth-child(4){overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d5dae0}.tr span:nth-child(5){text-align:right;color:var(--mu)}
+.tr i{width:6px;height:14px;border-radius:2px;display:block}.sep{height:1px;background:var(--ln);margin:4px 10px}
+#near{margin:6px 10px 2px;font-size:12px}#near div{display:flex;justify-content:space-between;padding:1px 0;white-space:nowrap;overflow:hidden}#near span{color:var(--mu);margin-left:6px}
+#modes{right:12px;top:12px;padding:5px;display:flex;gap:4px}
+button{font:inherit;color:var(--tx);background:rgba(255,255,255,.06);border:1px solid var(--ln);border-radius:8px;padding:5px 10px;cursor:pointer}
+button.on{background:var(--tx);color:#111;border-color:var(--tx)}button:hover{border-color:rgba(255,255,255,.35)}
+#tele{left:12px;bottom:104px;padding:10px 14px;display:flex;gap:16px;align-items:flex-end}
+#spd{font-size:44px;font-weight:700;line-height:.9;font-variant-numeric:tabular-nums;min-width:86px;text-align:right}#spd small{display:block;font-size:10px;color:var(--mu);font-weight:500;letter-spacing:1px;margin-top:4px}
+#gear{font-size:30px;font-weight:700;width:30px;text-align:center}#gear small{display:block;font-size:10px;color:var(--mu);font-weight:500;letter-spacing:1px}
+.bar{width:10px;height:58px;background:rgba(255,255,255,.08);border-radius:5px;position:relative;overflow:hidden}.bar i{position:absolute;left:0;right:0;bottom:0;border-radius:5px}
+#rpm{width:190px;height:8px;background:rgba(255,255,255,.08);border-radius:4px;overflow:hidden;margin-bottom:6px}#rpm i{display:block;height:100%;background:linear-gradient(90deg,#39c08a 0 62%,#f2c200 62% 84%,#ff4d4d 84%)}
+#gg{width:58px;height:58px;border-radius:50%;border:1px solid var(--ln);position:relative;background:radial-gradient(circle,transparent 48%,rgba(255,255,255,.06) 49%,transparent 51%)}
+#gg i{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--ac);left:25px;top:25px}
+#lapbox{font-variant-numeric:tabular-nums;font-size:12px;color:var(--mu)}#lapbox b{color:var(--tx);font-size:15px}
+#feed{right:12px;top:64px;width:250px;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;display:flex;flex-direction:column;gap:5px}
+.ev{background:var(--pan);border:1px solid var(--ln);border-left:3px solid var(--a);border-radius:8px;padding:5px 9px;font-size:12px;transition:opacity .6s}.ev.r{border-left-color:var(--b)}.ev.c{border-left-color:var(--y)}
+.ev small{color:var(--mu);display:block}
+#bar{left:12px;right:12px;bottom:12px;padding:8px 12px 8px;display:flex;gap:10px;align-items:center}
+#tl{flex:1;height:64px;cursor:pointer;display:block}
+#bar select{font:inherit;background:rgba(255,255,255,.06);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:4px}
+#load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:var(--bg);z-index:20;font-size:16px}
+#load small{color:var(--mu)}#help{right:12px;bottom:104px;padding:8px 12px;font-size:11.5px;color:var(--mu);max-width:300px;display:none}
+#help b{color:var(--tx);font-weight:600}body.cock #help,body.cock #feed{display:none}
+#note{margin:4px 10px 4px;font-size:10.5px;color:var(--mu)}
+@media(max-width:1150px){#status{top:58px}#feed{top:108px}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/jsm/"}}</script>
+</head><body>
+<video id="vid" playsinline muted preload="auto"></video><div id="novid">No race video for this lap</div>
+<div id="yt" style="position:absolute;inset:0;display:none;background:#000"><div id="ytp"></div></div><canvas id="gl"></canvas>
+<div id="ar"></div><div id="labels"></div>
+<div id="tower" class="pan"><h4>ORDER (LAPS FROM TIMING)</h4><div id="trows"></div><div class="sep"></div><h4>ON TRACK NEAR US</h4><div id="near"></div><div class="sep"></div><div id="note">Solid label: seen on our video. Outlined label and ~: place presumed from timing (drawn within 100 m of us; whole field in the overview).</div></div>
+<div id="status" class="pan"><b id="clock">--:--:--</b><span id="day"></span><span>Lap <b id="lapn">-</b></span><span id="drv"></span><span id="flag">GREEN</span></div>
+<div id="modes" class="pan"><button data-m="overview" title="1">Overview</button><button data-m="follow" title="2">Follow</button><button data-m="chase" title="3">Chase</button><button data-m="cockpit" title="4">Cockpit</button><button id="snd" title="M">Sound off</button><button id="hb" title="H">?</button></div>
+<div id="feed" class="pan"></div>
+<div id="tele" class="pan"><div id="spd">0<small>MPH</small></div><div id="gear">N<small>GEAR</small></div>
+ <div><div id="rpm"><i style="width:0"></i></div><div id="lapbox">lap time <b id="lapt">0:00.0</b></div></div>
+ <div class="bar" title="throttle"><i id="tps" style="background:#39c08a;height:0"></i></div><div class="bar" title="brake"><i id="brk" style="background:#ff4d4d;height:0"></i></div>
+ <div id="gg"><i></i></div></div>
+<div id="help" class="pan"><b>Space</b> play/pause · <b>←/→</b> 5 s (Shift 30 s) · <b>[ ]</b> lap · <b>, .</b> speed · <b>1–4</b> camera · <b>E</b> next pass · <b>C</b> next caution · <b>D</b> day · <b>F</b> whole field on/off · <b>M</b> sound · wheel: zoom, all the way in = cockpit</div>
+<div id="bar" class="pan"><button id="play">▶</button><select id="speed"><option>0.5</option><option selected>1</option><option>2</option><option>4</option><option>10</option><option>30</option><option>120</option></select>
+ <select id="daysel"></select><canvas id="tl"></canvas></div>
+<div id="load"><div id="lmsg">Loading…</div><small>aerial photo, timing, telemetry (about 40 MB)</small></div>
+<script>(function(){var P={"data/ego_Sat.bin": 5, "data/ego_Sun.bin": 6, "data/meta.json": 2, "data/tracks_Sat.bin": 2, "data/tracks_Sun.bin": 2, "track/scene_lite/ground_naip.glb": 4},f0=window.fetch.bind(window);window.fetch=function(u,o){var s=(typeof u==='string'?u:u.url).split('?')[0],k=Object.keys(P).find(function(x){return s.endsWith(x)});if(!k)return f0(u,o);var a=[];for(var i=0;i<P[k];i++)a.push(f0(s+'.part'+(i<10?'0':'')+i).then(function(r){if(!r.ok)throw new Error(r.status+' '+s);return r.arrayBuffer()}));return Promise.all(a).then(function(b){return new Response(new Blob(b))})}})();</script><script>window.VIEWER_CFG={data:"./data/",ghost:".",scene:"scene_lite",ground:"naip",youtube:true};</script><script src="https://www.youtube.com/iframe_api" async></script><script type="module" src="./app.js"></script>
+<a href="../" style="position:absolute;left:14px;bottom:6px;z-index:9;font:12px -apple-system,sans-serif;color:#ffd23f;text-decoration:none">&larr; all pages</a></body></html>

@@ -1,0 +1,337 @@
+day,lap,driver,segment,turn,label,loss_s,cars,flag,stations
+Sat,3,Alex Kershetsky,C2R,T2,local caution (flag seen),3.8,442 288 703,yellow,F01 F12
+Sat,3,Alex Kershetsky,C3L,T3,local caution (flag seen),1.825,703 916 525,yellow,F01 F12
+Sat,3,Alex Kershetsky,C4R,T3a,local caution (flag seen),1.1,703 525 916,yellow,F01 F12
+Sat,3,Alex Kershetsky,C16R,T11 hairpin,local caution (flag seen),41.019,703 785 916,board_lit,F10
+Sat,3,Alex Kershetsky,C17L,T12,local caution (flag seen),8.264,703 57 785,board_lit,F10
+Sat,4,Alex Kershetsky,C2R,T2,FCY,1.7,57 703 916,board_lit,F12
+Sat,4,Alex Kershetsky,C3L,T3,FCY,0.075,703 916 414,board_lit,F12
+Sat,4,Alex Kershetsky,C4R,T3a,FCY,0.3,916 703 414,board_lit,F12
+Sat,4,Alex Kershetsky,C5R,T4,FCY,2.333,703 33 26,yellow,F03 F14
+Sat,4,Alex Kershetsky,C6R,T5,FCY,0.6,33,yellow,F03 F14
+Sat,6,Alex Kershetsky,C1L,T1,FCY,7.367,916 785,green,F19 F20
+Sat,10,Alex Kershetsky,C15R,T10a,local caution (flag seen),14.85,89 16 33,yellow,F09 F21
+Sat,10,Alex Kershetsky,C16R,T11 hairpin,local caution (flag seen),3.819,89 16,board_lit,F10
+Sat,10,Alex Kershetsky,C17L,T12,local caution (flag seen),0.071,89 16,board_lit,F10
+Sat,11,Alex Kershetsky,C12R,T9a,local caution (flag seen),22.487,226 60 511,yellow,F18
+Sat,11,Alex Kershetsky,C13R,T10 entry,local caution (flag seen),1.992,16,yellow,F18
+Sat,11,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),0.125,16 226,yellow,F11
+Sat,12,Alex Kershetsky,C5R,T4,local caution (flag seen),-0.4,702 60 177,surface_or_other,F03 F14
+Sat,12,Alex Kershetsky,C6R,T5,local caution (flag seen),-0.067,60 177 43,surface_or_other,F03 F14
+Sat,13,Alex Kershetsky,C15R,T10a,FCY,4.65,,yellow,F09 F21
+Sat,13,Alex Kershetsky,C16R,T11 hairpin,FCY,5.169,24,board_lit,F10
+Sat,13,Alex Kershetsky,C17L,T12,FCY,1.984,24,board_lit,F10
+Sat,19,Alex Kershetsky,C1L,T1,FCY,7.367,60,green,F19 F20
+Sat,20,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),0.3,60 605 33,yellow,F11
+Sat,20,Alex Kershetsky,C15R,T10a,local caution (flag seen),0.2,60 818 605,white,F09
+Sat,22,Alex Kershetsky,C1L,T1,local caution (flag seen),0.417,818 31 938,yellow,F19 F20
+Sat,23,Alex Kershetsky,C2R,T2,local caution (flag seen),12.75,24 175 745,yellow,F01 F12
+Sat,23,Alex Kershetsky,C3L,T3,local caution (flag seen),3.525,,yellow,F01 F12
+Sat,23,Alex Kershetsky,C4R,T3a,local caution (flag seen),2.45,,yellow,F01 F12
+Sat,25,Alex Kershetsky,C8R,T7,FCY,12.983,16 408 87,yellow,F06
+Sat,25,Alex Kershetsky,C9L,T8,FCY,1.15,16,yellow,F06
+Sat,25,Alex Kershetsky,C10R,T8a,FCY,0.488,16,yellow,F06
+Sat,25,Alex Kershetsky,C11L,T9,FCY,1.9,16,yellow,F06
+Sat,25,Alex Kershetsky,C12R,T9a,FCY,4.737,16,yellow,F18
+Sat,25,Alex Kershetsky,C13R,T10 entry,FCY,2.942,16,yellow,F18
+Sat,25,Alex Kershetsky,C14L,T10 exit,FCY,3.0,16,surface_or_other,F11
+Sat,28,Alex Kershetsky,C1L,T1,FCY,25.217,89 1 909,yellow,F19 F20
+Sat,30,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),0.475,55 121 89,yellow,F11
+Sat,33,Alex Kershetsky,C15R,T10a,local caution (flag seen),14.4,191 112 580,yellow,F09 F21
+Sat,33,Alex Kershetsky,C16R,T11 hairpin,local caution (flag seen),4.194,112 191 580,board_lit,F10
+Sat,33,Alex Kershetsky,C17L,T12,local caution (flag seen),0.187,112 580 191,board_lit,F10
+Sat,34,Alex Kershetsky,C8R,T7,local caution (flag seen),5.833,971 700,yellow,F06
+Sat,34,Alex Kershetsky,C9L,T8,local caution (flag seen),1.55,,yellow,F06
+Sat,34,Alex Kershetsky,C10R,T8a,local caution (flag seen),0.388,,yellow,F06
+Sat,34,Alex Kershetsky,C11L,T9,local caution (flag seen),2.075,,yellow,F06
+Sat,34,Alex Kershetsky,C15R,T10a,local caution (flag seen),18.5,700 971 695,yellow,F09
+Sat,35,Alex Kershetsky,C8R,T7,FCY,12.383,110 47,yellow,F06
+Sat,35,Alex Kershetsky,C9L,T8,FCY,1.95,47,yellow,F06
+Sat,35,Alex Kershetsky,C10R,T8a,FCY,0.638,47,yellow,F06
+Sat,35,Alex Kershetsky,C11L,T9,FCY,3.6,47,yellow,F06
+Sat,38,Alex Kershetsky,C1L,T1,FCY,5.767,82 144,yellow,F19 F20
+Sat,40,Alex Kershetsky,C1L,T1,local caution (flag seen),11.467,144 47 110,yellow,F19 F20
+Sat,41,Alex Kershetsky,C1L,T1,local caution (flag seen),13.167,245 695 226,yellow,F19 F20
+Sat,41,Alex Kershetsky,C16R,T11 hairpin,local caution (flag seen),13.969,75 16 43,board_lit,F10
+Sat,41,Alex Kershetsky,C17L,T12,local caution (flag seen),15.894,110 544 89,board_lit,F10
+Sat,44,Alex Kershetsky,C5R,T4,local caution (flag seen),1.758,5 35 695,yellow,F03 F14
+Sat,44,Alex Kershetsky,C6R,T5,local caution (flag seen),5.825,5 695 35,yellow,F03 F14
+Sat,44,Alex Kershetsky,C8R,T7,local caution (flag seen),3.383,5 35 282,white,F06
+Sat,44,Alex Kershetsky,C9L,T8,local caution (flag seen),0.9,5 35 282,white,F06
+Sat,44,Alex Kershetsky,C10R,T8a,local caution (flag seen),0.338,5 35 282,white,F06
+Sat,44,Alex Kershetsky,C11L,T9,local caution (flag seen),2.0,5 35 282,white,F06
+Sat,44,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),1.55,5 420 89,yellow,F11
+Sat,47,Alex Kershetsky,C2R,T2,local caution (flag seen),6.775,282 30 680,yellow,F01 F12
+Sat,47,Alex Kershetsky,C3L,T3,local caution (flag seen),1.975,282 833,yellow,F01 F12
+Sat,47,Alex Kershetsky,C4R,T3a,local caution (flag seen),3.25,282 680 833,yellow,F01 F12
+Sat,50,Alex Kershetsky,C15R,T10a,local caution (flag seen),6.475,621 116,yellow,F09 F21
+Sat,51,Alex Kershetsky,C12R,T9a,local caution (flag seen),8.887,15,board_lit,F18
+Sat,51,Alex Kershetsky,C13R,T10 entry,local caution (flag seen),3.142,15,board_lit,F18
+Sat,51,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),16.5,414 325 15,yellow,F11
+Sat,53,Alex Kershetsky,C12R,T9a,local caution (flag seen),24.237,833 938 605,board_lit,F18
+Sat,53,Alex Kershetsky,C13R,T10 entry,local caution (flag seen),6.392,833,board_lit,F18
+Sat,53,Alex Kershetsky,C14L,T10 exit,local caution (flag seen),1.0,833,yellow,F11
+Sat,55,Nick,C8R,T7,red/pit/out-lap,9.521,,yellow,F06
+Sat,55,Nick,C9L,T8,red/pit/out-lap,1.55,,yellow,F06
+Sat,55,Nick,C10R,T8a,red/pit/out-lap,0.475,,yellow,F06
+Sat,55,Nick,C11L,T9,red/pit/out-lap,1.519,,yellow,F06
+Sat,56,Nick,C12R,T9a,local caution (flag seen),-0.025,938 818 670,board_lit,F18
+Sat,56,Nick,C13R,T10 entry,local caution (flag seen),0.3,938 818 670,board_lit,F18
+Sat,56,Nick,C15R,T10a,local-caution candidate,11.55,39 938 101,yellow,F09
+Sat,57,Nick,C15R,T10a,local caution (flag seen),11.3,938 12 39,yellow,F09 F21
+Sat,57,Nick,C16R,T11 hairpin,local caution (flag seen),10.675,12 143 938,board_lit,F10
+Sat,57,Nick,C17L,T12,local caution (flag seen),1.222,143 12,board_lit,F10
+Sat,58,Nick,C2R,T2,local-caution candidate,0.962,143 58,white,F01
+Sat,58,Nick,C3L,T3,local-caution candidate,1.1,143 58,white,F01
+Sat,58,Nick,C4R,T3a,local-caution candidate,1.737,143 58,white,F01
+Sat,58,Nick,C15R,T10a,local caution (flag seen),12.65,511 39 938,yellow,F09
+Sat,61,Nick,C15R,T10a,local caution (flag seen),3.562,31 245,board_lit,F21
+Sat,62,Nick,C15R,T10a,local caution (flag seen),1.8,999 269 94,board_lit,F21
+Sat,65,Nick,C14L,T10 exit,local caution (flag seen),0.25,91 83 66,yellow,F11
+Sat,68,Nick,C8R,T7,local caution (flag seen),6.621,16 41 83,yellow,F06
+Sat,68,Nick,C9L,T8,local caution (flag seen),-0.05,16 41 83,yellow,F06
+Sat,68,Nick,C10R,T8a,local caution (flag seen),-0.05,16 41 83,yellow,F06
+Sat,68,Nick,C11L,T9,local caution (flag seen),-0.306,16 83,yellow,F06
+Sat,70,Nick,C5R,T4,local caution (flag seen),-0.05,123 94,yellow,F03 F14
+Sat,70,Nick,C6R,T5,local caution (flag seen),-0.058,123 94,yellow,F03 F14
+Sat,72,Nick,C8R,T7,FCY,14.771,833 43 621,yellow,F06
+Sat,72,Nick,C9L,T8,FCY,1.9,43 83,yellow,F06
+Sat,72,Nick,C10R,T8a,FCY,0.675,43 83,yellow,F06
+Sat,72,Nick,C11L,T9,FCY,3.169,43 83,yellow,F06
+Sat,75,Nick,C16R,T11 hairpin,FCY,6.675,,board_lit,F10
+Sat,75,Nick,C17L,T12,FCY,2.304,,board_lit,F10
+Sat,78,Nick,C14L,T10 exit,local caution (flag seen),7.575,182 119 127,yellow,F11
+Sat,81,Nick,C1L,T1,local caution (flag seen),0.3,,yellow,F20
+Sat,83,Nick,C15R,T10a,traffic likely,0.8,299 269,white,F09
+Sat,91,Nick,C8R,T7,local caution (flag seen),9.421,33 30 442,yellow,F06
+Sat,91,Nick,C9L,T8,local caution (flag seen),0.3,33 30 442,yellow,F06
+Sat,91,Nick,C10R,T8a,local caution (flag seen),0.075,33 30 442,yellow,F06
+Sat,91,Nick,C11L,T9,local caution (flag seen),0.069,33 30 442,yellow,F06
+Sat,92,Nick,C8R,T7,local caution (flag seen),2.537,14 511 52,white,F06
+Sat,92,Nick,C9L,T8,local caution (flag seen),1.75,14 511 52,white,F06
+Sat,92,Nick,C10R,T8a,local caution (flag seen),0.35,14 511 52,white,F06
+Sat,92,Nick,C11L,T9,local caution (flag seen),0.844,14 511 52,white,F06
+Sat,100,Nick,C8R,T7,local caution (flag seen),11.971,177 717 32,yellow,F06
+Sat,100,Nick,C9L,T8,local caution (flag seen),0.35,177 32,yellow,F06
+Sat,100,Nick,C10R,T8a,local caution (flag seen),0.15,177 32,yellow,F06
+Sat,100,Nick,C11L,T9,local caution (flag seen),0.294,177 32,yellow,F06
+Sat,101,Nick,C8R,T7,local caution (flag seen),10.346,177 94 191,yellow,F06
+Sat,101,Nick,C9L,T8,local caution (flag seen),0.075,177 94,yellow,F06
+Sat,101,Nick,C10R,T8a,local caution (flag seen),0.025,177 94,yellow,F06
+Sat,101,Nick,C11L,T9,local caution (flag seen),-0.056,94 177,yellow,F06
+Sat,102,Nick,C8R,T7,local caution (flag seen),1.471,90 48 191,board_lit,F06
+Sat,102,Nick,C9L,T8,local caution (flag seen),0.6,90 48 191,board_lit,F06
+Sat,102,Nick,C10R,T8a,local caution (flag seen),0.1,90 48 191,board_lit,F06
+Sat,102,Nick,C11L,T9,local caution (flag seen),0.194,90 48 191,board_lit,F06
+Sat,102,Nick,C15R,T10a,local caution (flag seen),2.4,48 90 191,board_lit,F21
+Sat,104,Nick,C8R,T7,local caution (flag seen),6.021,119 66,yellow,F06
+Sat,104,Nick,C9L,T8,local caution (flag seen),1.45,119 66,yellow,F06
+Sat,104,Nick,C10R,T8a,local caution (flag seen),0.575,119 66,yellow,F06
+Sat,104,Nick,C11L,T9,local caution (flag seen),2.119,119 66,yellow,F06
+Sat,104,Nick,C12R,T9a,local caution (flag seen),1.15,119 66,board_lit,F18
+Sat,104,Nick,C13R,T10 entry,local caution (flag seen),0.175,507 119 66,board_lit,F18
+Sat,105,Nick,C8R,T7,local caution (flag seen),4.388,5 746 3,yellow,F06
+Sat,105,Nick,C9L,T8,local caution (flag seen),1.05,5 746 3,yellow,F06
+Sat,105,Nick,C10R,T8a,local caution (flag seen),0.3,5 746 3,yellow,F06
+Sat,105,Nick,C11L,T9,local caution (flag seen),2.344,5 746 3,yellow,F06
+Sat,114,Josef,C8R,T7,local caution (flag seen),18.344,695 245 5,yellow,F06
+Sat,114,Josef,C9L,T8,local caution (flag seen),0.12,695,yellow,F06
+Sat,114,Josef,C10R,T8a,local caution (flag seen),-0.025,695,yellow,F06
+Sat,114,Josef,C11L,T9,local caution (flag seen),-0.25,695 245,yellow,F06
+Sat,115,Josef,C8R,T7,red/pit/out-lap,13.144,5 110 695,yellow,F06
+Sat,115,Josef,C9L,T8,red/pit/out-lap,0.42,57 5 110,yellow,F06
+Sat,115,Josef,C10R,T8a,red/pit/out-lap,0.05,57 5 110,yellow,F06
+Sat,115,Josef,C11L,T9,red/pit/out-lap,0.075,57 5 110,yellow,F06
+Sat,117,Josef,C8R,T7,local caution (flag seen),3.456,118 909 25,yellow,F06
+Sat,117,Josef,C9L,T8,local caution (flag seen),1.12,118 909 83,yellow,F06
+Sat,117,Josef,C10R,T8a,local caution (flag seen),0.45,118 909 83,yellow,F06
+Sat,117,Josef,C11L,T9,local caution (flag seen),1.775,118 909 83,yellow,F06
+Sat,117,Josef,C12R,T9a,local caution (flag seen),0.675,909 118 83,board_lit,F18
+Sat,117,Josef,C13R,T10 entry,local caution (flag seen),0.275,909 118 83,board_lit,F18
+Sat,120,Josef,C14L,T10 exit,local caution (flag seen),1.45,670 31 118,yellow,F11
+Sat,121,Josef,C12R,T9a,local caution (flag seen),9.175,5 118 746,board_lit,F18
+Sat,121,Josef,C13R,T10 entry,local caution (flag seen),3.15,916 5 31,board_lit,F18
+Sat,125,Josef,C5R,T4,local caution (flag seen),5.325,746 699 177,yellow,F03 F14
+Sat,125,Josef,C6R,T5,local caution (flag seen),3.84,746 699 177,yellow,F03 F14
+Sun,137,Alex Laloum,C5R,T4,local caution (flag seen),2.717,7 82,yellow,F03 F14
+Sun,137,Alex Laloum,C6R,T5,local caution (flag seen),2.875,7 82 299,yellow,F03 F14
+Sun,137,Alex Laloum,C14L,T10 exit,local caution (flag seen),0.617,127 971 299,yellow,F11
+Sun,138,Alex Laloum,C5R,T4,local caution (flag seen),2.842,299 15 127,yellow,F03 F14
+Sun,138,Alex Laloum,C6R,T5,local caution (flag seen),2.6,507 299 15,yellow,F03 F14
+Sun,140,Alex Laloum,C1L,T1,local caution (flag seen),-0.087,580 999 444,yellow,F19 F20
+Sun,140,Alex Laloum,C14L,T10 exit,local caution (flag seen),1.8,580 66 444,yellow,F11
+Sun,141,Alex Laloum,C1L,T1,red/pit/out-lap,26.613,831 580 444,yellow,F19 F20
+Sun,141,Alex Laloum,C16R,T11 hairpin,red/pit/out-lap,10.717,580 238 900,board_lit,F10
+Sun,141,Alex Laloum,C17L,T12,red/pit/out-lap,15.23,580 66 38,board_lit,F10
+Sun,144,Alex Laloum,C8R,T7,local caution (flag seen),4.013,43 26,white,F06
+Sun,144,Alex Laloum,C9L,T8,local caution (flag seen),1.5,26,white,F06
+Sun,144,Alex Laloum,C10R,T8a,local caution (flag seen),0.62,26,white,F06
+Sun,144,Alex Laloum,C11L,T9,local caution (flag seen),3.088,26 43,white,F06
+Sun,144,Alex Laloum,C12R,T9a,local caution (flag seen),3.017,43 26,board_lit,F18
+Sun,144,Alex Laloum,C13R,T10 entry,local caution (flag seen),3.2,26 31,board_lit,F18
+Sun,144,Alex Laloum,C15R,T10a,local-caution candidate,2.462,26 31 762,board_lit,F09 F21
+Sun,146,Alex Laloum,C1L,T1,FCY,-0.238,,yellow,F19 F20
+Sun,146,Alex Laloum,C16R,T11 hairpin,FCY,6.717,19 833 60,board_lit,F10
+Sun,146,Alex Laloum,C17L,T12,FCY,5.494,833 60 19,board_lit,F10
+Sun,147,Alex Laloum,C2R,T2,FCY,4.45,833 19 15,yellow,F01 F12
+Sun,147,Alex Laloum,C3L,T3,FCY,1.175,19 833 15,yellow,F01 F12
+Sun,147,Alex Laloum,C4R,T3a,FCY,2.4,19 833 15,yellow,F01 F12
+Sun,151,Alex Laloum,C12R,T9a,FCY,6.317,60 153 41,board_lit,F18
+Sun,151,Alex Laloum,C13R,T10 entry,FCY,8.1,153 60 41,board_lit,F18
+Sun,151,Alex Laloum,C14L,T10 exit,FCY,1.95,60 153,yellow,F11
+Sun,159,Alex Laloum,C2R,T2,local caution (flag seen),6.2,711 544 662,yellow,F01 F12
+Sun,159,Alex Laloum,C3L,T3,local caution (flag seen),1.2,544 662 57,yellow,F01 F12
+Sun,159,Alex Laloum,C4R,T3a,local caution (flag seen),2.025,544 662 711,yellow,F01 F12
+Sun,161,Alex Laloum,C8R,T7,local caution (flag seen),3.212,48 703 38,yellow,F06
+Sun,161,Alex Laloum,C9L,T8,local caution (flag seen),0.85,48 703,yellow,F06
+Sun,161,Alex Laloum,C10R,T8a,local caution (flag seen),0.52,48 703,yellow,F06
+Sun,161,Alex Laloum,C11L,T9,local caution (flag seen),2.287,48 703 38,yellow,F06
+Sun,161,Alex Laloum,C12R,T9a,local caution (flag seen),2.917,48 703 38,board_lit,F18
+Sun,161,Alex Laloum,C13R,T10 entry,local caution (flag seen),3.35,48 703 38,board_lit,F18
+Sun,161,Alex Laloum,C14L,T10 exit,local caution (flag seen),0.9,48 703 38,yellow,F11
+Sun,167,Alex Laloum,C5R,T4,local caution (flag seen),-0.65,662,yellow,F03 F14
+Sun,167,Alex Laloum,C6R,T5,local caution (flag seen),0.742,662,yellow,F03 F14
+Sun,168,Alex Laloum,C5R,T4,local caution (flag seen),1.417,64 745 2,yellow,F03 F14
+Sun,168,Alex Laloum,C6R,T5,local caution (flag seen),1.125,64 745 2,yellow,F03 F14
+Sun,170,Alex Laloum,C5R,T4,local caution (flag seen),19.517,140 746 10,yellow,F03 F14
+Sun,170,Alex Laloum,C6R,T5,local caution (flag seen),3.725,746 328,yellow,F03 F14
+Sun,170,Alex Laloum,C15R,T10a,local caution (flag seen),1.337,57 177 325,board_lit,F21
+Sun,170,Alex Laloum,C16R,T11 hairpin,local caution (flag seen),5.292,57 177 321,board_lit,F10
+Sun,170,Alex Laloum,C17L,T12,local caution (flag seen),0.932,321 177 57,board_lit,F10
+Sun,175,Alex Laloum,C5R,T4,traffic possible,0.267,36 744,yellow,F03 F14
+Sun,175,Alex Laloum,C6R,T5,traffic likely,0.925,744 36,yellow,F03 F14
+Sun,176,Alex Laloum,C5R,T4,FCY,0.279,52 43 33,yellow,F03 F14
+Sun,176,Alex Laloum,C6R,T5,FCY,1.213,52 43 33,yellow,F03 F14
+Sun,176,Alex Laloum,C12R,T9a,FCY,3.617,52 33 325,board_lit,F18
+Sun,176,Alex Laloum,C13R,T10 entry,FCY,3.15,52 33 325,board_lit,F18
+Sun,176,Alex Laloum,C14L,T10 exit,FCY,1.15,52 33,yellow,F11
+Sun,176,Alex Laloum,C15R,T10a,FCY,7.862,52 33 43,yellow,F09 F21
+Sun,184,Alex Laloum,C2R,T2,local caution (flag seen),-0.85,703 2,yellow,F01 F12
+Sun,184,Alex Laloum,C3L,T3,local caution (flag seen),0.05,2 703,yellow,F01 F12
+Sun,184,Alex Laloum,C4R,T3a,local caution (flag seen),1.075,2,yellow,F01 F12
+Sun,185,Alex Laloum,C2R,T2,FCY,8.033,916 91,yellow,F01 F12
+Sun,185,Alex Laloum,C3L,T3,FCY,1.725,916,yellow,F01 F12
+Sun,185,Alex Laloum,C4R,T3a,FCY,1.425,916,yellow,F01 F12
+Sun,185,Alex Laloum,C15R,T10a,FCY,2.038,121 33,board_lit,F21
+Sun,185,Alex Laloum,C16R,T11 hairpin,FCY,3.492,121,board_lit,F10
+Sun,185,Alex Laloum,C17L,T12,FCY,10.464,86 916 121,board_lit,F10
+Sun,187,Michael Chess,C15R,T10a,red/pit/out-lap,6.62,31 7 911,yellow,F09 F21
+Sun,189,Michael Chess,C15R,T10a,local caution (flag seen),0.795,,yellow,F09 F21
+Sun,190,Michael Chess,C14L,T10 exit,local caution (flag seen),8.1,144 916 440,yellow,F11
+Sun,191,Michael Chess,C2R,T2,local-caution candidate,2.071,444 144 121,white,F01
+Sun,191,Michael Chess,C3L,T3,local-caution candidate,0.817,444 144 121,white,F01
+Sun,191,Michael Chess,C4R,T3a,local-caution candidate,1.05,444 144 121,white,F01
+Sun,191,Michael Chess,C8R,T7,local caution (flag seen),8.054,717 144 121,yellow,F06
+Sun,191,Michael Chess,C9L,T8,local caution (flag seen),0.35,121 717 199,yellow,F06
+Sun,191,Michael Chess,C10R,T8a,local caution (flag seen),0.075,121 717 199,yellow,F06
+Sun,191,Michael Chess,C11L,T9,local caution (flag seen),0.25,121 717 199,yellow,F06
+Sun,192,Michael Chess,C8R,T7,red/pit/out-lap,6.454,,yellow,F06
+Sun,192,Michael Chess,C9L,T8,red/pit/out-lap,2.275,,yellow,F06
+Sun,192,Michael Chess,C10R,T8a,red/pit/out-lap,0.325,,yellow,F06
+Sun,192,Michael Chess,C11L,T9,red/pit/out-lap,0.475,,yellow,F06
+Sun,203,Michael Chess,C8R,T7,local caution (flag seen),5.954,41 47 83,yellow,F06
+Sun,203,Michael Chess,C9L,T8,local caution (flag seen),0.8,41,yellow,F06
+Sun,203,Michael Chess,C10R,T8a,local caution (flag seen),0.425,41,yellow,F06
+Sun,203,Michael Chess,C11L,T9,local caution (flag seen),2.3,41,yellow,F06
+Sun,203,Michael Chess,C12R,T9a,local caution (flag seen),3.325,41,board_lit,F18
+Sun,203,Michael Chess,C13R,T10 entry,local caution (flag seen),-0.175,41,board_lit,F18
+Sun,204,Michael Chess,C5R,T4,red/pit/out-lap,3.35,605 321 502,yellow,F03 F14
+Sun,204,Michael Chess,C6R,T5,red/pit/out-lap,16.658,321 605 146,yellow,F03 F14
+Sun,204,Michael Chess,C8R,T7,red/pit/out-lap,8.154,,yellow,F06
+Sun,204,Michael Chess,C9L,T8,red/pit/out-lap,3.6,,yellow,F06
+Sun,204,Michael Chess,C10R,T8a,red/pit/out-lap,1.125,,yellow,F06
+Sun,204,Michael Chess,C11L,T9,red/pit/out-lap,7.7,,yellow,F06
+Sun,204,Michael Chess,C12R,T9a,red/pit/out-lap,7.45,,board_lit,F18
+Sun,204,Michael Chess,C13R,T10 entry,red/pit/out-lap,0.925,,board_lit,F18
+Sun,204,Michael Chess,C15R,T10a,red/pit/out-lap,8.42,,yellow,F09 F21
+Sun,204,Michael Chess,C16R,T11 hairpin,red/pit/out-lap,12.262,,board_lit,F10
+Sun,204,Michael Chess,C17L,T12,red/pit/out-lap,2.679,,board_lit,F10
+Sun,215,Michael Chess,C12R,T9a,local caution (flag seen),4.9,41 25 83,board_lit,F18
+Sun,215,Michael Chess,C13R,T10 entry,local caution (flag seen),5.725,41 25 83,board_lit,F18
+Sun,215,Michael Chess,C14L,T10 exit,local caution (flag seen),1.433,41 25 83,yellow,F11
+Sun,216,Michael Chess,C12R,T9a,local caution (flag seen),4.567,507 60 440,board_lit,F18
+Sun,216,Michael Chess,C13R,T10 entry,local caution (flag seen),3.708,507 60 440,board_lit,F18
+Sun,216,Michael Chess,C14L,T10 exit,local caution (flag seen),1.1,507 440 60,yellow,F11
+Sun,217,Michael Chess,C12R,T9a,local caution (flag seen),8.0,119 91 175,board_lit,F18
+Sun,217,Michael Chess,C13R,T10 entry,local caution (flag seen),5.475,119 91 300,board_lit,F18
+Sun,217,Michael Chess,C14L,T10 exit,clean,0.0,119 91 300,yellow,F11
+Sun,218,Michael Chess,C12R,T9a,red/pit/out-lap,8.2,299,yellow,F18
+Sun,218,Michael Chess,C13R,T10 entry,red/pit/out-lap,2.875,,yellow,F18
+Sun,219,Michael Chess,C1L,T1,red/pit/out-lap,4.137,255,green,F19 F20
+Sun,219,Michael Chess,C16R,T11 hairpin,red/pit/out-lap,4.012,255,board_lit,F10
+Sun,219,Michael Chess,C17L,T12,red/pit/out-lap,0.713,255,board_lit,F10
+Sun,220,Michael Chess,C1L,T1,FCY,0.612,255,green,F19
+Sun,225,Michael Chess,C8R,T7,local caution (flag seen),8.904,676 83 64,yellow,F06
+Sun,225,Michael Chess,C9L,T8,local caution (flag seen),0.2,83 676,yellow,F06
+Sun,225,Michael Chess,C10R,T8a,local caution (flag seen),0.025,83 676 64,yellow,F06
+Sun,225,Michael Chess,C11L,T9,local caution (flag seen),0.025,83 676 64,yellow,F06
+Sun,226,Michael Chess,C8R,T7,local caution (flag seen),19.004,800 135,yellow,F06
+Sun,226,Michael Chess,C9L,T8,local caution (flag seen),0.45,800 135,yellow,F06
+Sun,226,Michael Chess,C10R,T8a,local caution (flag seen),0.075,800 135,yellow,F06
+Sun,226,Michael Chess,C11L,T9,local caution (flag seen),0.55,800 135,yellow,F06
+Sun,227,Michael Chess,C1L,T1,local caution (flag seen),-0.162,,yellow,F19 F20
+Sun,227,Michael Chess,C5R,T4,local caution (flag seen),3.525,180,yellow,F03 F14
+Sun,227,Michael Chess,C6R,T5,local caution (flag seen),4.833,180,yellow,F03 F14
+Sun,227,Michael Chess,C15R,T10a,local caution (flag seen),7.47,,board_lit,F21
+Sun,227,Michael Chess,C16R,T11 hairpin,local caution (flag seen),4.212,,board_lit,F10
+Sun,227,Michael Chess,C17L,T12,local caution (flag seen),1.304,,board_lit,F10
+Sun,228,Michael Chess,C1L,T1,local caution (flag seen),2.737,,yellow,F19 F20
+Sun,229,Michael Chess,C1L,T1,FCY,17.588,58 199 77,yellow,F19 F20
+Sun,230,Michael Chess,C2R,T2,FCY,2.737,58 135 199,yellow,F01 F12
+Sun,230,Michael Chess,C3L,T3,FCY,1.3,58 135 6,yellow,F01 F12
+Sun,230,Michael Chess,C4R,T3a,FCY,1.8,58 135 6,yellow,F01 F12
+Sun,236,Michael Chess,C14L,T10 exit,FCY,1.35,,yellow,F11
+Sun,241,Josef,C15R,T10a,local caution (flag seen),12.3,621 41 101,yellow,F09 F21
+Sun,250,Josef,C12R,T9a,local caution (flag seen),1.875,143 63 67,board_lit,F18
+Sun,250,Josef,C13R,T10 entry,local caution (flag seen),1.75,143 63 300,board_lit,F18
+Sun,252,Josef,C1L,T1,FCY,0.175,45 300 18,yellow,F19 F20
+Sun,252,Josef,C12R,T9a,FCY,2.075,662 818 119,board_lit,F18
+Sun,252,Josef,C13R,T10 entry,FCY,0.85,662 818 83,board_lit,F18
+Sun,258,Josef,C12R,T9a,local caution (flag seen),2.425,12 153 300,yellow,F18
+Sun,258,Josef,C13R,T10 entry,local caution (flag seen),-0.6,153 12 300,yellow,F18
+Sun,260,Josef,C2R,T2,local caution (flag seen),1.919,969 199 180,yellow,F01 F12
+Sun,260,Josef,C3L,T3,local caution (flag seen),0.7,969 199 180,yellow,F01 F12
+Sun,260,Josef,C4R,T3a,local caution (flag seen),0.4,969 199 180,yellow,F01 F12
+Sun,263,Josef,C2R,T2,local caution (flag seen),0.319,10 92 41,yellow,F01 F12
+Sun,263,Josef,C3L,T3,local caution (flag seen),-0.05,92 662 702,yellow,F01 F12
+Sun,263,Josef,C4R,T3a,local caution (flag seen),0.375,662 702 92,yellow,F01 F12
+Sun,264,Josef,C2R,T2,local caution (flag seen),0.094,82 143,yellow,F01 F12
+Sun,264,Josef,C3L,T3,local caution (flag seen),-0.1,143,yellow,F01 F12
+Sun,264,Josef,C4R,T3a,local caution (flag seen),0.325,2 143,yellow,F01 F12
+Sun,264,Josef,C8R,T7,local caution (flag seen),6.619,199 833 226,yellow,F06
+Sun,264,Josef,C9L,T8,local caution (flag seen),0.52,833 226 199,yellow,F06
+Sun,264,Josef,C10R,T8a,local caution (flag seen),0.1,833 226 199,yellow,F06
+Sun,264,Josef,C11L,T9,local caution (flag seen),0.25,226 833 199,yellow,F06
+Sun,265,Josef,C2R,T2,FCY,5.869,199 901 833,yellow,F01 F12
+Sun,265,Josef,C3L,T3,FCY,0.275,199 901 833,yellow,F01 F12
+Sun,265,Josef,C4R,T3a,FCY,0.45,901 199 833,yellow,F01 F12
+Sun,267,Josef,C1L,T1,FCY,9.875,704 199 833,green,F20
+Sun,267,Josef,C15R,T10a,FCY,4.125,704,yellow,F09 F21
+Sun,267,Josef,C16R,T11 hairpin,FCY,4.825,704 199,board_lit,F10
+Sun,267,Josef,C17L,T12,FCY,0.753,704,board_lit,F10
+Sun,276,Josef,C5R,T4,local caution (flag seen),1.508,299 525 124,yellow,F14
+Sun,276,Josef,C6R,T5,local caution (flag seen),1.757,299 525 124,yellow,F14
+Sun,277,Josef,C5R,T4,local caution (flag seen),2.108,442,board_lit,F14
+Sun,277,Josef,C6R,T5,local caution (flag seen),0.457,442,board_lit,F14
+Sun,278,Josef,C5R,T4,local caution (flag seen),4.775,925 511 299,yellow,F03 F14
+Sun,278,Josef,C6R,T5,local caution (flag seen),4.69,925 916 5,yellow,F03 F14
+Sun,281,Josef,C15R,T10a,local caution (flag seen),4.725,101 911 999,yellow,F09
+Sun,281,Josef,C16R,T11 hairpin,local caution (flag seen),4.8,101 911 38,board_lit,F10
+Sun,281,Josef,C17L,T12,local caution (flag seen),0.046,101,board_lit,F10
+Sun,284,Josef,C8R,T7,local caution (flag seen),2.494,704 38 92,yellow,F06
+Sun,284,Josef,C9L,T8,local caution (flag seen),-0.03,704 38 5,yellow,F06
+Sun,284,Josef,C10R,T8a,local caution (flag seen),-0.05,704 38 5,yellow,F06
+Sun,284,Josef,C11L,T9,local caution (flag seen),-0.2,704 38 47,yellow,F06
+Sun,284,Josef,C15R,T10a,local caution (flag seen),9.65,47 90 16,yellow,F09 F21
+Sun,284,Josef,C16R,T11 hairpin,local caution (flag seen),5.95,47 704 38,board_lit,F10
+Sun,284,Josef,C17L,T12,local caution (flag seen),0.087,47 704,board_lit,F10
+Sun,285,Josef,C8R,T7,local caution (flag seen),1.894,818 90 16,yellow,F06
+Sun,285,Josef,C9L,T8,local caution (flag seen),0.195,90 16,yellow,F06
+Sun,285,Josef,C10R,T8a,local caution (flag seen),-0.05,90 16,yellow,F06
+Sun,285,Josef,C11L,T9,local caution (flag seen),-0.075,38 90 16,yellow,F06
+Sun,286,Josef,C5R,T4,local caution (flag seen),0.45,38,yellow,F03 F14
+Sun,286,Josef,C6R,T5,local caution (flag seen),0.09,38 255 321,yellow,F03 F14
+Sun,286,Josef,C14L,T10 exit,local caution (flag seen),1.075,255 676 38,yellow,F11
+Sun,286,Josef,C15R,T10a,local caution (flag seen),11.7,321 3 255,yellow,F09
+Sun,287,Josef,C5R,T4,local-caution candidate,1.108,255 288,yellow,F03
+Sun,287,Josef,C6R,T5,local-caution candidate,0.807,255 288,yellow,F03

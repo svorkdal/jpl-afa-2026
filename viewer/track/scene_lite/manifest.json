@@ -1,0 +1,11 @@
+{
+ "files": [
+  "ground_naip.glb"
+ ],
+ "frame": {
+  "three_js": "X = east (local x), Y = up (AC height - h0, 0 = AC road at the S/F point), Z = -north (local -y); metres; origin = S/F point (UTM 10N E 547768.486 N 4223877.804)",
+  "scale": 1.0002428319040455,
+  "theta_deg": -38.09510721357472
+ },
+ "licence": "ground_naip.glb: USDA NAIP orthoimagery (public domain) on a height grid.  No third-party track model in this folder."
+}
