@@ -25,3 +25,11 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
   details in `post_race_analysis/tools/site/README.md`. Holds stills and nine short clips cut from the onboard video.
 - Answers come back as files or as issues titled "Answers: ..."; read them with `tools/site/contrib_import.py --issues`, then rebuild the site.
 - Viewer: the 3D view follows a running clock steered by the YouTube player (it was about 0.15 s behind); `-` / `=` trim it.
+
+## 16 Dec 2026, night: notes in the 3D viewer
+
+- `viewer/notes.js` + `viewer/data/moments.json`: Notes panel (N) with the race events and the ten telemetry moments the
+  race report lists; visitors can add notes, which stay in their browser and download as a `.racerecord` file for the
+  event viewer / Race Analysis app. No team record is published.
+- The event viewer itself (`moments/`) is NOT on the site: `build_site.py --moments` would add it, but its 10 Hz telemetry
+  files trip the keep-out scan and raw telemetry is on the keep-out list. Owner's decision pending.

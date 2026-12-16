@@ -5,6 +5,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { World } from './lib/scene.js';
 import { loadCarAsset, buildCarFromAsset, buildCar } from './lib/car.js';
+import { Notes } from './notes.js';
 
 const $ = id => document.getElementById(id);
 const CLS = { A: '#338ced', B: '#e76624', C: '#00a888' };
@@ -481,6 +482,7 @@ function drawHUD(force) {
   $('near').innerHTML = ah.concat(bh).map(n => `<div>${n.gap > 0 ? '▲' : '▼'} #${n.c.car} ${(n.c.meta.name || '').slice(0, 16)}<span>${Math.abs(n.gap).toFixed(0)} m · ${(Math.abs(n.gap) / v).toFixed(1)} s${n.src ? '' : ' ~'}</span></div>`).join('') || '<div><span>no car within 400 m</span></div>';
   // pass events
   const i = bis(D.evT, t) - 1; if (i !== lastEv) { if (i >= 0 && i === lastEv + 1 && t - D.evT[i] < 3) { const ev = D.events[i]; const m = META.cars[ev.car] || {}; toast(`${ev.dir > 0 ? 'Went by' : 'Passed by'} #${ev.car} ${m.name || ''}`, `${ev.turn}${ev.loss != null ? ' · ' + (ev.loss >= 0 ? '+' : '') + ev.loss + ' s' : ''}`, ev.dir > 0 ? '' : 'r'); } lastEv = i; }
+  Notes.tick(t);
   drawCursor();
 }
 function toast(a, b, cls) { const f = $('feed'); const d = document.createElement('div'); d.className = 'ev ' + (cls || ''); d.innerHTML = `${a}<small>${b}</small>`; f.prepend(d); while (f.children.length > 4) f.lastChild.remove(); setTimeout(() => { d.style.opacity = 0; setTimeout(() => d.remove(), 700); }, 7000); }
@@ -494,13 +496,14 @@ function drawTimeline() {
   let a = 0; for (let i = 1; i <= D.laps.length; i++) { if (i === D.laps.length || D.laps[i].stint !== D.laps[a].stint) { const x0 = X(D.laps[a].t0), x1 = X(D.laps[i - 1].t1); g.fillStyle = DRV[D.drivers.indexOf(D.laps[a].driver) % 5]; g.globalAlpha = 0.85; g.fillRect(x0, 2, Math.max(1, x1 - x0 - 1), 13); g.globalAlpha = 1; g.fillStyle = '#0b0d10'; if (x1 - x0 > 60) g.fillText(D.laps[a].driver, x0 + 5, 9); a = i; } }
   for (const c of D.cautions) { const full = c.kind.startsWith('full') || c.kind === 'red flag'; g.fillStyle = c.kind === 'red flag' ? '#c0392b' : full ? '#8b939c' : c.board === 'white likely' ? '#e9edf2' : '#f2a600'; g.fillRect(X(c.t0), full ? 19 : 26, Math.max(2, X(c.t1) - X(c.t0)), full ? 14 : 7); }
   for (const e of D.events) { g.fillStyle = e.dir > 0 ? '#338ced' : '#e76624'; g.fillRect(X(e.t), e.dir > 0 ? 37 : 43, 1.5, 5); }
+  Notes.draw(g, X);
   for (const l of D.laps) if (l.pit) { g.fillStyle = '#fff'; g.fillRect(X(l.t0), 16, Math.max(1.5, X(l.t1) - X(l.t0)), 2); }
   g.fillStyle = '#9aa3ae'; const d0 = new Date(D.t0 * 1000); const step = [1800, 3600, 7200].find(s => X(s) >= 46) || 7200; let tick = Math.ceil(D.t0 / step) * step;
   for (; tick < D.t0 + D.dur; tick += step) { const x = X(tick - D.t0); g.fillRect(x, 50, 1, 4); g.fillText(new Date(tick * 1000).toLocaleTimeString('en-GB', { timeZone: 'America/Los_Angeles', hour: '2-digit', minute: '2-digit' }), x + 3, 58); }
   tlBase = g.getImageData(0, 0, cv.width, cv.height); drawCursor();
 }
 function drawCursor() { const cv = $('tl'); if (!tlBase) return; const g = cv.getContext('2d'); g.putImageData(tlBase, 0, 0); const x = t / D.dur * cv.clientWidth; g.fillStyle = '#fff'; g.fillRect(x - 0.75, 0, 1.5, 50); }
-function seek(tt) { t = clamp(tt, 0, D.dur - 1); lastEv = bis(D.evT, t) - 1; disp.clear(); udisp.clear(); frame(performance.now(), true); }
+function seek(tt) { t = clamp(tt, 0, D.dur - 1); lastEv = bis(D.evT, t) - 1; Notes.seeked(t); disp.clear(); udisp.clear(); frame(performance.now(), true); }
 
 // ------------------------------------------------------------------------------------------------ loop + input
 function frame(now, once) {
@@ -517,7 +520,7 @@ function frame(now, once) {
   if (!once) requestAnimationFrame(frame);
 }
 function setPlaying(p) { playing = p; $('play').textContent = p ? '❚❚' : '▶'; if (!p) $('vid').pause(); }
-async function setDay(name, tt = null) { D = await loadDay(name); day = name; $('daysel').value = name; buildDayObjects(); t = tt ?? D.laps[0].t0 + 5; vidId = -1; lastEv = bis(D.evT, t) - 1; }
+async function setDay(name, tt = null) { D = await loadDay(name); day = name; $('daysel').value = name; buildDayObjects(); t = tt ?? D.laps[0].t0 + 5; vidId = -1; lastEv = bis(D.evT, t) - 1; Notes.setDay(D, t); }
 function bind() {
   $('play').onclick = () => setPlaying(!playing);
   $('speed').onchange = e => { speed = +e.target.value; };
@@ -535,13 +538,14 @@ function bind() {
     else if (k === 'c') { const c = D.cautions.find(c => c.t0 > t + 10); if (c) seek(c.t0 - 8); }
     else seek(t + (+k));
   };
+  $('nb').onclick = () => Notes.toggle();
   $('hb').onclick = () => { const h = $('help'); h.style.display = h.style.display === 'block' ? 'none' : 'block'; };
   const tl = $('tl'); let drag = false; const at = ev => seek((ev.clientX - tl.getBoundingClientRect().left) / tl.clientWidth * D.dur);
   tl.onpointerdown = ev => { drag = true; try { tl.setPointerCapture(ev.pointerId); } catch (e) { /* synthetic */ } at(ev); };
   tl.onpointermove = ev => { if (drag) at(ev); }; tl.onpointerup = tl.onpointercancel = () => { drag = false; };
   addEventListener('wheel', ev => { if (mode === 'cockpit' && ev.deltaY > 0 && ev.target.id !== 'tl') setMode('chase'); }, { passive: true });
   addEventListener('keydown', async ev => {
-    if (ev.target.tagName === 'SELECT') return; const k = ev.key;
+    if (['SELECT', 'INPUT', 'TEXTAREA'].includes(ev.target.tagName)) return; const k = ev.key;
     if (k === ' ') { ev.preventDefault(); setPlaying(!playing); }
     else if (k === 'ArrowLeft') seek(t - (ev.shiftKey ? 30 : 5)); else if (k === 'ArrowRight') seek(t + (ev.shiftKey ? 30 : 5));
     else if ((k === '-' || k === '=') && CFG.youtube) { ytLag = Math.round((ytLag + (k === '=' ? 0.05 : -0.05)) * 100) / 100; try { localStorage.setItem('v3d.vlag', ytLag); } catch (e) {} ytE = null; $('note') && ($('note').textContent = `3D view ${ytLag >= 0 ? '+' : ''}${ytLag.toFixed(2)} s against the video`); }
@@ -552,6 +556,7 @@ function bind() {
     else if (k === 'c' || k === 'C') { const c = D.cautions.find(c => c.t0 > t + 10); if (c) seek(c.t0 - 8); }
     else if (k === 'd' || k === 'D') { await setDay(day === 'Sat' ? 'Sun' : 'Sat'); placeCamera(); }
     else if (k === 'f' || k === 'F') { fieldKey = !(fieldKey ?? (mode === 'overview')); disp.clear(); }
+    else if (k === 'n' || k === 'N') Notes.toggle();
     else if (k === 'm' || k === 'M') $('snd').click(); else if (k === 'h' || k === 'H') $('hb').click(); else if (k === 'l' || k === 'L') { labelsOn = !labelsOn; $('labels').style.display = labelsOn ? 'block' : 'none'; }
   });
 }
@@ -564,6 +569,7 @@ function timeToT(d, hh) { const [h, m, s] = hh.split(':').map(Number); const bas
   try {
     META = await (await fetch(DATA + 'meta.json')).json();
     for (const k of Object.keys(META.days)) { const o = document.createElement('option'); o.textContent = k; $('daysel').appendChild(o); }
+    await Notes.init({ slug: META.race, data: DATA, record: !window.VIEWER_CFG, now: () => t, seek, redraw: drawTimeline, toast });
     await buildScene();
     const h = parseHash(); const d0 = h.day && META.days[h.day] ? h.day : 'Sat';
     let d1 = d0; if (h.u) for (const k of Object.keys(META.days)) { const dd = META.days[k]; if (+h.u >= dd.t0 && +h.u <= dd.t0 + dd.n / META.hz) d1 = k; }
