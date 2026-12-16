@@ -1,0 +1,151 @@
+car,team,cls,make,desc,n,s,eye,pictures
+1,Team Apathy,C,1971 Honda 600,"teal Honda 600 kei car, rusty patina, tall box wing, wide fenders; ""1"" on door",23,142,4,2
+2,Doit4dale,C,2007 Chevy Monte carlo,"black Monte Carlo, NASCAR ""Goodwrench"" livery, ""GM Goodwrench Quick Lube"" across the tail, red lower stripe; ""2""",82,489,5,2
+3,Bok Choy Boiz (R),A,1991 Mazda Miata,"dark green Miata with hardtop; white roundel ""3"" with white flame/squid graphic",52,454,3,2
+5,Almost Average Autosports,B,2005 MINI Cooper,"blue MINI, white roof, silver door with green edge; ""5"" in white square",219,1858,7,2
+6,Team Tinyvette,C,1969 Opel GT,"yellow Opel GT; ""6"" in white square on door",42,325,3,2
+7,AKME Racing,C,1983 Mazda RX7,"turquoise first-gen Mazda RX-7, crumpled silver lower panels; ""7"" in a white roundel",33,229,2,2
+8,Outlook Not So Good,B,1993 Mazda Miata,"black Miata with hardtop, gold wheels; ""8"" in white roundel (8-ball)",29,225,5,2
+10,The Supranos,B,1970 Toyota Corona,"Toyota Corona sedan (1970), white top, dark grey lower with an orange/white stripe, orange wheels; ""10"" in a white oval",91,1096,11,2
+12,Seattle Scallywags (R),C,2004 VW Jetta,"silver VW Jetta mk4, blue and green side stripes; black ""12"" on rear door",25,294,4,2
+13,Pacemaker Racing,B,1978 Nissan 280z,,11,120,3,2
+14,Quattro Idiot Dads,C,2005 Audi A4,"Audi A4 in Mondrian colour blocks (blue / yellow / red / white), red and yellow horns on the roof; ""14""",26,123,3,2
+15,Initial Jeep,,1997 Jeep Cherokee,"blue Jeep Cherokee, yellow ""Vault-Tec"" stripes; ""15"" on a white board in the rear side window, antenna prop on the roof",48,302,4,2
+16,Electric Turtle,C,2018 Chevy Bolt EV,"blue Chevy Bolt EV hatch; white ""16"", ""electrify america"" panel",65,497,5,2
+18,Degenerates,B,1996 Acura Integra,,12,131,3,2
+19,Scrubbing Bubbles,C,1965 VW Scirocco,"pale blue VW Beetle body, patina; ""19"" on door",78,1068,9,2
+24,Redline & Regret...(R),C,1991 Acura Integra,"red Acura Integra; white ""24"" on door",35,413,5,2
+25,LT Racing,B,1998 VW Cabriolet,"red VW Cabriolet with a tall yellow cage; ""25"" in a white roundel",80,515,13,2
+26,Go Go Godzilla,B,1994 Volvo 940,"green Volvo 940 sedan; white ""26""",30,411,3,2
+29,RFMC,B,2002 Mini Cooper,,1,5,1,1
+30,Deferred Maintenance...(R),B,2002 Mercedes C230K,"white Mercedes C230K sport coupe, purple wheels; ""30"" in a speed-limit roundel",106,677,7,2
+31,Good Ol’ Boys Racing (R),B,2010 Chrysler 300,"white Chrysler 300; ""31"" on rear door",109,964,6,2
+32,Team Dave,C,1993 Honda Accord,"white Honda Accord, black lower with red stripe, big hoop prop on the tail; ""32"" in black box",113,565,15,2
+33,BM Badwrench Racing,A,1997 BMW 328,,44,725,6,2
+35,Red Pigy,A,2001 Mercedes SLK320,,0,0,0,0
+36,SUPA DUPA Racing….,B,1983 VW Wabbit,"blue VW Rabbit with a dark front and white diagonal; ""36"" on white",4,45,3,2
+38,Martinelli Racing,B,2001 Mercedes SLK 320,"white Mercedes SLK, big rear wing; ""38"" in black roundel",126,841,6,2
+39,Its all about the Waste,A,1996 BMW 328is,"white BMW E36 coupe; ""39"", ""CHASING Crappy CARS / its all about the Waste"" on side",25,282,6,2
+41,Distilled Racing,B,1941 Ford Tudor,"black 1941 Ford Tudor sedan; gold ""41"", ""DISTILLED RACING"" on the doors",189,1067,6,2
+43,The Spy Who Drove Me….,B,2008 Honda Civic,"dark navy Honda Civic sedan with white tail and bumper; ""43"" in a roundel on the rear door",74,1057,4,2
+45,M45 Racing,C,1963 Studebaker Avanti,,47,402,7,2
+47,HAZARD FRAUGHT,B,2009 Mini Cooper,"red MINI, black roof; white ""47"" on side glass, ""HAZARD FRAUGHT""",66,586,4,2
+48,Fancy Chicken Racing,C,1992 VW Jetta,"black-and-white police-livery VW Jetta, roof bar; ""48"", ""FANCY CHICKEN"", ""LAW-N-FORCEMENT""",50,307,5,2
+52,War Admiral (R),A,2009 Ford Mustang,"dark grey/black Mustang (S197), orange roof stripe; orange ""52""",31,346,2,2
+55,Scuderia Fordrarri Racing (R),C,2002 Ford Focus,"red Ford Focus hatchback, yellow lettering low on the doors",56,363,6,2
+57,Scrinado,C,1987 VW Scirocco,"silver VW Scirocco mk2; ""57"" on a black panel",54,412,6,2
+58,Cheezy Poof Racing,A,1996 Mazda Miata,"yellow Miata with black bee stripes; ""58"" on door",50,671,5,2
+60,18 Wheelers,C,1981 Dodge Charger,"silver Dodge Charger hatch (1980s); black ""60""",141,1881,4,2
+63,People's Republic of Racing,C,1991 Honda Crx,"orange-red Honda CRX, black wing; ""63"" in white roundel, ""CAR BOMB"" plate",48,364,3,2
+64,Bare Minimum,C,1998 VW Beetle,"white VW New Beetle, open rear hatch glass, pink sticker on the tail; plate ""MYBTL""",72,458,6,2
+66,Ska Patrol,B,2000 Audi A6,"Audi A6, white front / black rear with checker band; ""66"" in black roundel",88,734,5,2
+67,Soma Lemons (R),B,2000 Mazda Miata,"blue Miata roadster, yellow cage, yellow centre stripe; white ""67""",24,204,5,2
+75,Mow money mow problems,C,2003 Chevy 1500,"white Chevy 1500 pickup with cage; ""75"" on door",45,242,6,2
+77,Beeeyond Repair,B,2006 Mazda 3,,16,105,2,2
+79,OuiStink,B,1998 Audi A4,"tan/gold Audi A4 sedan; white ""79"" on dark square",6,80,3,2
+81,Colonel Angus Racing,C,2007 Ford Focus,"maroon Ford Focus hatch, yellow/orange lower stripes; yellow ""81""",17,99,3,2
+82,Terry Racing Development (R),C,1982 Toyota Tercel,"lime-yellow Toyota Tercel hatch, red/orange stripes; ""82""",85,565,9,2
+83,Dirty Duck Racing,B,1983 VW Rabbit,"black VW Rabbit covered in stickers, red object on roof; ""83"" in white roundel",104,967,6,2
+84,Cork Screw Racing,C,2004 Kia Rio,"lavender Kia Rio sedan with green roof, stickers across the tail; ""84"" on rear door",35,325,5,2
+86,Salty Sailor Racing Team?,C,1986 Honda CRX,"black Honda CRX; pink ""86""",11,123,4,2
+87,CR-X T C,C,1987 Honda CRX,"white Honda CRX, black lower/tail, red-blue diagonal stripes; ""87""",39,299,5,2
+89,GT Poorty Racing,C,1983 Ford Fairmont,dark grey 1980s fastback hatch (Fairmont/Fox body); no number visible from behind,8,122,1,2
+90,Fiero Libre,B,1987 Pontiac Fiero,"white Pontiac Fiero; black ""90""",22,267,3,2
+91,Rotten Spud Racing,C,2003 VW Golf,"silver VW Golf mk4, black fender flares; ""91""",36,303,4,2
+92,Shake and Break again,A,2005 BMW e36,"dark grey BMW 3-series sedan, M-colour stripes on the C-pillar; white ""92"", ""BMW MOTORSPORT budget division""",19,271,7,2
+94,U Con Racing (R),C,1994 Ford Ranger,,39,373,6,2
+99,Skinny Pedal Syndicate,C,1989 Pontiac Firebird,"red third-gen Pontiac Firebird, black lower; white ""99""",19,114,5,2
+101,Team JABBA Racing,A,2013 Subaru BRZ,"dark grey/black Subaru BRZ; white ""101""",29,364,5,2
+108,Betsy and The B-Team,C,1995 Ford Escort LX,"white Ford Escort, red stripe, red wheels; ""108"" on black square",23,151,6,2
+110,Close Enough Engineering,A,1994 BMW 325is,"dark grey primer BMW E36 coupe; ""110"" on door",54,472,5,2
+112,Blue Balls Racing,B,2005 Subaru Legacy,,22,325,5,2
+116,Citron Pressé Racing,A,1996 BMW Z3,"black BMW Z3 roadster with cage; ""116""",53,324,5,2
+118,Lexxy and the Wall Bangers,B,2002 LEXUS IS300,"silver Lexus IS300 with big wing; ""118"" in a black roundel, purple lettering",87,442,2,2
+119,Patent It!,B,1995 Dodge Neon,"pale blue Dodge Neon, orange stripe over tail (Gulf colours); ""119""",31,518,1,1
+121,Livermoron Racing,A,2003 BMW 325ci,"white BMW E46 coupe, light blue band; ""121"", ""LIVERMORONS""",140,1165,1,1
+122,Team Slowtus,C,2005 Ford Focus,,0,0,0,0
+123,Duranimals (R),C,2008 Mazda 3,"black Mazda3 sedan, yellow ""Duranimals"" graffiti; ""123""",15,130,2,2
+124,Sorry For Party Racing,C,1978 Chevy LUV,"leopard-print Chevy LUV pickup, green/orange wheels; ""124"" on a board behind the cab",63,330,7,2
+127,RUN-CRV,C,2001 Honda CRV,"dark blue Honda CR-V, big roof wing; ""RUN CRV"", ""127""",28,335,6,2
+135,Skid Games,A,1994 BMW 325is,"white BMW E36 coupe with green diagonal and green tail; ""135""",25,211,3,2
+140,Wrangle-it by T&A Garage,B,1999 Honda Civic,"blue Honda Civic sedan with big wing; yellow ""Wrangle-it"", white ""140""",16,248,2,2
+143,Faster Farms: 18 years of….,C,1966 Plymouth Belvedere,"pale blue/white patina Plymouth Belvedere, huge wing uprights; ""143"", yellow ""Faster Farms"" panel",124,727,4,2
+144,Table For One Racing,A,1987 BMW 325i,"white BMW E30, big rear wing; ""144"" on door",79,843,4,2
+146,Calculated Chaos Racing (R),C,1988 Honda Civic,"dark grey Honda Civic wagon; red ""146"" on white",46,290,6,2
+153,Circuit Circulator Superstars (R),C,1996 Subaru Legacy,"pale blue Subaru Legacy sedan, orange lower and stripe (Gulf colours), orange cage; ""153""",98,995,4,2
+157,Argonaut Racing,B,1991 Mazda Miata,"grey Miata with red hardtop; red ""157"" on door",68,420,3,2
+175,DONUT A-HOLES,C,1995 Honda Civic,"faded pink/white Honda Civic coupe; ""175"" on rear side glass",47,347,5,2
+177,Uncle Joe's Racing,B,1983 Toyota Celica,"battered white Toyota Celica liftback; black ""177""",178,1755,5,2
+180,Breaking Badly (R),,2003 BMW 330Ci,,2,98,2,2
+182,Team Piss Jug,B,1979 Mazda RX7,,4,38,1,1
+189,Tired Iron Racing,A,1991 Mazda Miata,"orange Miata with fastback top and a painted face; ""189"" on side glass and tail",2,53,2,2
+191,Princess Diana and the….,A,2003 BMW 330i,,16,158,3,2
+199,Prince Rogers Nelson,B,2005 Mazda Miata,"metallic purple Miata roadster; gold ""199""",86,732,7,2
+217,Battle Scarred Motorsports,C,1989 VW GTI,"VW GTI hatch in turquoise/yellow/blue blocks with a red tailgate; ""217"" on black, ""BATTLE SCARRED""",43,432,6,2
+226,Saints of Vehicular Torture (SVT),B,1999 Ford Contour,"silver Ford Contour; red ""TEXT ME"", ""226"" on a black panel",50,399,9,2
+238,Not-All-Us,B,1983 Porsche 944,"Porsche 944 in teal ""great wave"" livery; ""238"" in black roundel",15,187,3,2
+245,Shitty Shitty Bang Bang,C,1984 Volvo 245,"yellow Volvo 245 wagon taxi, checker stripe; ""245 MOMS TAXI""",69,438,5,2
+249,Pony Keg,C,1986 Olds Cutlass,,2,51,1,1
+255,The B-Team replacements,B,1991 Honda Accord,"black Honda Accord sedan with big red/white block lettering, red wing; white ""255""",66,516,9,2
+269,Donut Pass Me,C,2001 Chrysler PT Cruiser,"Chrysler PT Cruiser, orange upper / green lower, green fins on the roof; ""269""",26,250,2,2
+282,Rancho de Llama,B,1978 Volvo 242,"teal-blue Volvo 242, orange/yellow stripes; ""282""",116,809,5,2
+288,Cray Cray Crayzolla,C,1986 Toyota Corolla,"teal Toyota Corolla hatch, grey front; ""288"" in purple roundel",26,231,5,2
+299,Auto Paint Trader Racing,B,1986 BMW 535,"dark navy BMW 535 (E28), red cage, yellow sponsor lettering on the side; ""299""",57,416,4,2
+300,Y-not,B,1986 BMW 325,"red BMW E30; ""300"" with white moose graphic",48,353,7,2
+321,Spacelemons: The Race Team,B,2004 Subaru Impreza,"cream Subaru Impreza sedan with a roof-top air-conditioner box, tall wing, brown stripes with a ""W""; ""321"" roundel",121,895,5,2
+325,Last Call Racing,B,1992 Mazda Miata,"purple Miata with white dot pattern, wing; ""325"" in a gold roundel",32,297,4,2
+328,Prickly Moose Racing,A,1997 BMW 328i,,5,62,2,2
+390,PuckerUp Racing (R),,1984 Porche 928,"red Porsche 928, rear wing; ""390""",38,268,8,2
+408,Top Bun (R),B,2002 Mazda Protégé,"dark navy Mazda Protege5; ""408"" in white square, ""TOP BUN"" hot dog",54,420,5,2
+414,Oktoberfest Racing,B,1970 BMW 2002,"BMW 2002 in blue/white Bavarian checker, blue roof, wide tail board; ""414""",41,886,1,1
+420,Scuderia Degno D'Oro,C,1977 VW Rabbit,,4,20,0,0
+440,Nopar,C,1989 Dodge Colt,"white Dodge Colt hatch, tie-dye lower band; ""440""",73,483,3,2
+442,Macguffin,C,1992 Nissan 300zx,"red Nissan 300ZX, yellow roof stripe; ""442"" in white roundel",67,970,7,2
+444,Going Boldly,B,2005 Ford Crown Vic,"black Crown Victoria, twin roof stacks; silver ""444"", ""GOING BOLDLY""",63,625,6,2
+493,Racing Probe(lem),B,1989 Ford Probe,"white Ford Probe with red/blue flame swoosh; ""493""",75,530,4,2
+502,Fair Disadvantage Racing,C,1992 Toyota Paseo,"dark navy Toyota Paseo with white dash pattern, wing, gold wheels; ""502""",94,551,2,2
+507,Hard Drivers (R),C,2010 Kia Forte,"silver Kia Forte Koup, yellow emblem on trunk; ""507""",119,701,7,2
+511,Fancy Chicken Racing,C,2006 Ford Focus,"yellow Ford Focus hatch; ""511"", ""Jokers""",69,616,8,2
+525,Shenanigans Racing,B,1989 BMW 525i,,45,450,5,2
+530,Eurobeaters,A,1998 BMW 328i,"BMW E36 sedan, blue over white, blue wing; ""530"", ""SUPER EUROBEAT""",6,155,4,2
+544,ONSET/Tetanus Racing,B,1960 Volvo PV544,"rusty brown Volvo PV544; ""544"" shield on the door",25,219,5,2
+546,Papa Smurf,A,1991 BMW 318,,16,262,6,2
+576,Engine Fire Pizza,B,1976 Olds Omega,,17,138,5,2
+580,TOP Drivers in the….,C,1993 Honda Civic,"white Honda Civic sedan, black torn-stripe ""WORKS"" livery, big wing; ""580""",38,408,5,2
+605,Aggressively Tacky,C,2002 Toyota Camry,"silver Toyota Camry, red roof edge, red and green side stripes; ""605"" on a white panel",120,790,4,2
+621,Titties and Bier,C,1996 VW Golf,,38,399,6,2
+662,A Fistful of Dollars (R),C,1962 Ford Ranchero,"cream Ford Ranchero, rusty; black ""662"" on tailgate",73,434,6,2
+670,Bernal Dads Racing,A,1992 Volvo 245,"white Volvo 245 wagon with a red wing frame on the roof; black ""670""",15,238,5,2
+676,TuRD Racing,C,1982 Toyota Supra,"white Toyota Supra, yellow/orange/red ""TuRD"" stripes, row of roof lights, tall exhaust stack; ""676""",43,703,5,2
+680,Nerd Herd GT,B,1995 Ford Mustang,"Mustang (SN95) red/white/blue, big wing; ""680""",50,477,3,2
+695,Team Black Bird,A,1976 Chevy Camaro,,31,368,3,2
+699,Team Dumb Idiots (TDI),C,2001 VW Beetle,"silver VW New Beetle, yellow roof; ""699""",65,442,5,2
+700,College Fund Racing,A,1993 Mazda Miata,"red Miata with hardtop; white ""700""",58,530,5,2
+702,College Fund Racing,A,1993 Mazda Miata,"bright blue Miata with hardtop; ""702"" on white panel",63,479,4,2
+703,College Fund Racing,B,1992 Mazda Miata,"red Miata, white rear bumper, hardtop; ""703"" on white panel",115,1010,4,2
+704,College Fund Racing,B,1992 Mazda Miata,"white Miata with hardtop; black ""704""",66,838,4,2
+711,FORE-GET ABOUT IT,C,2004 Lincoln LS,"Lincoln LS covered in green astroturf; white ""711""",64,430,8,2
+717,Eyesore Racing,A,1993 Mazda Miata,"rust/camo patina Miata roadster with cage; ""717""",84,480,5,2
+744,Miami Twice,B,1985 Mazda RX7,"white Mazda RX-7 with louvred lower doors, red cage, orange tail panel; black ""744""",21,241,3,2
+745,Whatever_Racecar,C,1985 Volvo 745,"white Volvo 745 wagon with stickers; ""745""",47,543,4,2
+746,Whatever_Racecar,A,1994 Mazda Miata,"blue Miata roadster, white dot pattern, cage; ""746""",37,638,3,2
+762,TuRD Racing,C,1985 Toyota Supra,"maroon brick-pattern Toyota Supra with exposed rear cage; yellow ""762"" on a white panel",104,810,8,2
+777,Pledge Rocket (R),B,1990 Honda Integra,"riveted silver ""rocket"" Honda Integra sedan, rocket nozzles on tail; ""777""",30,225,4,2
+785,Ur Moms Minivan Racing,C,1961 Nash Rambler,,6,52,5,2
+800,"""Adolescent Road Trip"""" (R)""""",C,2016 Subaru Impreza,"white Subaru Impreza sedan, blue and red vertical door stripes, graffiti lower, wing; ""800""",85,682,7,2
+816,Backslider Perfor'mance...(R),A,1994 Nissan 300zx,,5,29,3,2
+818,Mighty Morphin No….,C,2000 Toyota Corolla,"dark navy/black Toyota Corolla; gold ""818""",70,755,7,2
+831,Bernal Babies 2.0,B,1988 Ford Mustang,,7,60,3,2
+833,Bee Nice,B,2003 Lexus IS300,"black Lexus IS300 with yellow bee stripes on the doors; ""833""",82,735,4,2
+900,Yellow SAABmarine,C,1985 Saab 900,"yellow Saab 900, blue lower stripe and roof; ""900""",37,513,7,2
+901,The Fieroship of the Rings (R),C,1988 Pontiac Fiero,"green Pontiac Fiero, yellow/white lower stripes; ""901""",31,193,3,2
+909,Hand-Tight Racing,A,1992 Mazda Miata,"black Miata, white graffiti-style ""909""",41,192,6,2
+911,SUPA DUPA Racing….,C,1988 VW Jetta,"red VW Jetta mk2 with white stars; white ""911"" on door",57,649,5,2
+916,HULK SMASH! EU-TECH,B,1983 Porsche 944,"black Porsche 944; white ""916"", yellow ""916"" plate",83,919,2,2
+925,Dirty Ricks Meat Company,B,2011 Subaru Impreza,"silver Subaru Impreza sedan; ""925"" in white roundel",85,575,9,2
+938,Psychedelic Therapy,A,1984 Porsche 944,"green/purple psychedelic Porsche 944, big wing; ""938""",19,161,4,2
+950,Team Zoo,C,1986 Porsche 944,,0,0,0,0
+969,Fanchero,C,1962 Ford Ranchero,"white Ford Ranchero; light blue ""OnlyFans 969""",26,149,3,2
+971,Waffle Racers,B,1990 Mazda Miata,"blue Miata roadster, cage, wing; ""971"" on black square",66,572,4,2
+988,The Flagship of Theseus,B,1985 BMW 535i,"white BMW E28, green/blue chevrons; ""EMOTIONAL SUPPORT VEHICLE"", ""988""",21,188,2,2
+999,Guy’s Guys (R),C,1991 VW Jetta,"black VW Jetta mk2 with red flames, wing; ""999""",59,398,3,2
