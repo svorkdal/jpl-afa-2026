@@ -176,7 +176,7 @@ function queue() {
  <div class="zooms${q === 'flags' ? ' one' : ''}" id="zooms"></div>
  ${q === 'flags' ? `<div class="frames" id="frames"></div>` : ''}
  <div class="ctx"><img id="ctx" src="${it.ctx}" alt="whole frame"><div class="bx" style="left:${it.box[0] * 100}%;top:${it.box[1] * 100}%;width:${(it.box[2] - it.box[0]) * 100}%;height:${(it.box[3] - it.box[1]) * 100}%"></div></div>
- <p class="sm mu" style="margin-top:6px">The whole frame, with the box. <a href="../viewer/#u=${it.utc}&cam=cockpit">See this moment in the race video</a> (3D viewer).</p>
+ <p class="sm mu" style="margin-top:6px">The whole frame, with the box. <a href="../viewer/#u=${it.utc}&cam=cockpit">See this moment in the race video</a> (3D viewer; press N there to leave a note on what happened).</p>
 </div><div>
  <h2 style="margin-top:0">${esc(it.title)}</h2>
  <p class="sm mu">${esc(it.when)} · ${esc(it.sub)}</p><p class="sm">${esc(it.why)}</p>
