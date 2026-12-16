@@ -25,7 +25,7 @@ Reports, the 3D race viewer and the tables behind them, for the team.  Private: 
 
 - Everything read from telemetry and video is a notable moment (unconfirmed).  No contact, blocking or fault is claimed.
 - Between timing-line crossings a car's place is presumed from its lap time, not measured.
-- In the viewer, cars seen close to us on video without a sure number are drawn grey.
+- In the viewer, cars seen on video without a sure number are drawn grey; a number with `?` is right about 85 times in 100.
 - Not in this repository: the Garmin and stream video files, the third-party 3D track model (the viewer shows an aerial
   photo instead), raw telemetry, heart-rate channels.
 
