@@ -355,7 +355,8 @@ function layout() {
 function fold(id, on) { $(id).classList.toggle('min', on); try { localStorage.setItem('v3d.' + id, on ? '1' : '0'); } catch (e) { /* private mode */ } }
 function resize() {
   layout();
-  const ins = mode === 'cockpit', w = ins ? (SM ? 150 : 330) : innerWidth, h = ins ? (SM ? 96 : 210) : innerHeight;
+  const ins = mode === 'cockpit', r = ins ? $('gl').getBoundingClientRect() : null;        // the inset's size is the CSS's
+  const w = ins ? Math.max(60, Math.round(r.width)) : innerWidth, h = ins ? Math.max(40, Math.round(r.height)) : innerHeight;
   world.setSize(w, h, Math.min(2, devicePixelRatio || 1)); camera.aspect = w / h; camera.updateProjectionMatrix(); drawTimeline();
 }
 
