@@ -1,13 +1,14 @@
 # Sonoma AFA 2026, car 69: team pages
 
-Reports, the 3D race viewer and the tables behind them, for the team.  Private: race data, please do not pass it on.
+Reports, the 3D race viewer and the tables behind them, for the team.
 
 ## How to look at it
 
-1. Green **Code** button, **Download ZIP**, unzip.
-2. Open `index.html`.  Every report page works straight from the folder.
-3. The 3D viewer needs a small local web server (browsers do not load its data from a plain folder).  In the unzipped
-   folder run `python3 -m http.server 8000` and open <http://localhost:8000/>.
+Open **https://svorkdal.github.io/jpl-afa-2026/** in any browser.  Nothing to install.  The pages ask search engines not
+to list them, but anyone with the link can open them.
+
+Offline: green **Code** button, **Download ZIP**, unzip, open `index.html`.  The 3D viewer then needs a small local web
+server: in the unzipped folder run `python3 -m http.server 8000` and open <http://localhost:8000/>.
 
 ## What is here
 
