@@ -32,6 +32,6 @@ server: in the unzipped folder run `python3 -m http.server 8000` and open <http:
 - `identify/` holds stills cut from our onboard video and nine 16-second clips at reduced size without sound, so the
   boxes can be shown on the picture.  Answers sent from that page arrive as issues named "Answers: ..." or as files.
 - Not in this repository: the full Garmin and stream video files, the third-party 3D track model (the viewer shows an aerial
-  photo instead), the logger's raw files, heart-rate channels.
+  photo instead), the logger's raw files, the heart-rate channels (the reports give heart rate per stint).
 
 Built from the analysis project by `tools/site/build_site.py`; do not edit pages here by hand, they are overwritten.

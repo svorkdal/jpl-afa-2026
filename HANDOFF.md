@@ -48,5 +48,18 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
 
 - `moments/` Report tab: stitched best lap, corner by corner (all five drivers; the heatmap had left one out), braking,
   wheelspin and corner exits, superlatives.  From `races/Sonoma_AFA_2026/build/report_more.py`.
-- The team's own copies (zip, app) also have a "Heart rate" section.  The copy here is built with `--no-personal` and
-  has none; publishing it is the owner's decision.
+- Superseded the same night, see the next section: the "Heart rate" section is now published.
+
+## 16 Dec 2026, night: heart rate published, sections in the report pages, way back from the event viewer
+
+- Owner: "just add the heart rate data, no password encryption for now".  The reports' "Heart rate" section (per-stint
+  figures, two charts) is on `race/`, `coaching/` and the event viewer's Report tab.  The channels themselves are not
+  published (`tel_s<N>.js` still has the 14 car channels only).  The scan allows the words in `race/index.html`,
+  `coaching/index.html`, `moments/data/report.js` and the hub's `index.html` only.
+- `race/` and `coaching/` now carry what only the event viewer's Report tab had: stitched best lap, corner by corner,
+  braking, wheelspin and corner exits, heart rate, superlatives (figures embedded in the page).
+- The event viewer's header has "all pages" (back to the hub).
+- Charts: the pace lap before Sunday's green counted as part of Saturday's last stint ("1000 min into the stint" in the
+  brake fade chart).  It now belongs to Sunday's first stint and is not a racing lap.  The two-day car health and
+  position charts cut out the night.  Sunday's rear pads were Carbotech (owner); the brake chart said EBC, a
+  left-over from Buttonwillow.
