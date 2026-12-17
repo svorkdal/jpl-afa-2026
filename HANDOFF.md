@@ -43,3 +43,10 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
 - Scan: the one long base64 string in those files is taken out before the scan (random base64 holds access-key
   look-alikes); the files' headers and all other files are scanned as before.
 - No team record is published.  Verdicts and comments made on the public page stay in that browser until exported.
+
+## 16 Dec 2026, late: more in the event viewer's report
+
+- `moments/` Report tab: stitched best lap, corner by corner (all five drivers; the heatmap had left one out), braking,
+  wheelspin and corner exits, superlatives.  From `races/Sonoma_AFA_2026/build/report_more.py`.
+- The team's own copies (zip, app) also have a "Heart rate" section.  The copy here is built with `--no-personal` and
+  has none; publishing it is the owner's decision.
