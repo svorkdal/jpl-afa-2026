@@ -19,6 +19,7 @@ server: in the unzipped folder run `python3 -m http.server 8000` and open <http:
 | `traffic/` | Traffic, passing and cautions (passes, what a pass costs, what was behind each caution, flags and boards) |
 | `viewer/` | 3D race viewer: both days, our car from GPS, cars from our video, the field from timing; cockpit mode plays the race video from YouTube |
 | `ideal-line/` | Target lap from the car's own measured limits |
+| `moments/` | Event viewer (the page from Buttonwillow): every notable moment on a timeline and the map, with the video and 10 Hz telemetry (speed, brake, steering, wheel speeds, rpm, throttle, gear) |
 | `identify/` | Help identify cars and flags: how the naming works, three lists to answer, car book, database (`identify/db/`) |
 | `lap-traffic/`, `flags/` | Detail pages |
 | `data/` | The tables as CSV, listed in `data/README.md` |
@@ -31,6 +32,6 @@ server: in the unzipped folder run `python3 -m http.server 8000` and open <http:
 - `identify/` holds stills cut from our onboard video and nine 16-second clips at reduced size without sound, so the
   boxes can be shown on the picture.  Answers sent from that page arrive as issues named "Answers: ..." or as files.
 - Not in this repository: the full Garmin and stream video files, the third-party 3D track model (the viewer shows an aerial
-  photo instead), raw telemetry, heart-rate channels.
+  photo instead), the logger's raw files, heart-rate channels.
 
 Built from the analysis project by `tools/site/build_site.py`; do not edit pages here by hand, they are overwritten.

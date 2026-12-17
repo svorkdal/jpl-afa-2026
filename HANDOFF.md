@@ -33,3 +33,13 @@ State 16 Dec 2026: public, served by GitHub Pages at https://svorkdal.github.io/
   event viewer / Race Analysis app. No team record is published.
 - The event viewer itself (`moments/`) is NOT on the site: `build_site.py --moments` would add it, but its 10 Hz telemetry
   files trip the keep-out scan and raw telemetry is on the keep-out list. Owner's decision pending.
+
+## 16 Dec 2026, late: event viewer published (moments/)
+
+- The owner approved putting the event viewer and its 10 Hz telemetry on the public pages ("All good to put the telemetry
+  data up on the site").  `build_site.py` now builds it by default (`--no-moments` leaves it out).
+- `moments/data/tel_s<N>.js`: 14 car channels per stint (speed, brake, steering, four wheel speeds, rpm, throttle, gear,
+  yaw, map position).  No heart rate or band channel.
+- Scan: the one long base64 string in those files is taken out before the scan (random base64 holds access-key
+  look-alikes); the files' headers and all other files are scanned as before.
+- No team record is published.  Verdicts and comments made on the public page stay in that browser until exported.
